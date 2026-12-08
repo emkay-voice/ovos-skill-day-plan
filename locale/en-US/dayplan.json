@@ -1,0 +1,353 @@
+{
+ "say": {
+  "starting": [
+   "Time for {plan}. There are {count} steps.",
+   "Here we go: {plan}. {count} steps."
+  ],
+  "starting_person": [
+   "Time for {plan}, {person}. There are {count} steps.",
+   "Here we go, {person}: {plan}. {count} steps."
+  ],
+  "time_for": "It's time for {plan}. There are {count} steps.",
+  "time_for_person": "{person}, it's time for {plan}. There are {count} steps.",
+  "first_step": "First: {step}.",
+  "next_step": [
+   "Well done. Next: {step}.",
+   "Great. Now: {step}.",
+   "Super. Then: {step}."
+  ],
+  "last_step": [
+   "Last step: {step}.",
+   "And last of all: {step}."
+  ],
+  "skipped": "We'll skip that. Next: {step}.",
+  "back": "Back to: {step}.",
+  "again": "Now: {step}.",
+  "resumed": "Let's go on. Now: {step}.",
+  "step_minutes": "You have {minutes} minutes.",
+  "all_done": [
+   "All done. Well done!",
+   "Every step is done. Great!"
+  ],
+  "all_done_person": [
+   "All done, {person}. Well done!",
+   "Every step is done, {person}. Great!"
+  ],
+  "time_up": "The time for {step} is up. Say done when you're ready.",
+  "minute_left": "One minute left.",
+  "paused": "The plan is paused. Say go on when you're ready.",
+  "steps_left": "There are {count} steps left.",
+  "one_left": "This is the last step.",
+  "time_left": "There is {time} left of this step.",
+  "stopped": "Okay, the plan is stopped.",
+  "which_person": "For whom is {plan}? {persons}?",
+  "no_plans": "There are no plans yet. You can make one in the control panel, or say for example: add brushing teeth to the morning routine.",
+  "unknown_plan": "I don't know a plan called {plan}.",
+  "empty_plan": "{plan} has no steps yet.",
+  "plan_steps": "{plan} has {count} steps: {steps}.",
+  "plans_list": "The plans are: {plans}.",
+  "not_understood": "I didn't quite get that. Say for example: add brushing teeth to the morning routine.",
+  "added": "{step} is added to {plan}.",
+  "created": "I made a new plan, {plan}, with {step}.",
+  "not_in_plan": "{step} isn't in {plan}.",
+  "removed": "{step} is taken off {plan}.",
+  "how_long": "In how many minutes?",
+  "warn_set": "Okay. In {minutes} minutes it's time to {what}. I'll tell you.",
+  "warn_set_plain": "Okay, I'll tell you in {minutes} minutes.",
+  "warn_minute": "One more minute, then it's time to {what}.",
+  "warn_minute_plain": "One more minute.",
+  "warn_now": "Now it's time to {what}.",
+  "warn_now_plain": "Time's up.",
+  "warn_stopped": "Okay, the countdown is stopped.",
+  "break_start": "Okay, a break of {minutes} minutes. I'll tell you when it's over.",
+  "break_over": "The break is over.",
+  "break_over_plan": "The break is over. Say go on when you're ready for {step}.",
+  "feelings_ask": "How do you feel? Happy, sad, angry, scared, tired or calm?",
+  "feelings_unsure": "It's okay not to know, too. You can always tell a grown-up you feel safe with."
+ },
+ "screen": {
+  "left": "{time} left",
+  "time_up": "Time's up",
+  "all_done": "All done!",
+  "paused": "Paused",
+  "break": "Break",
+  "feelings": "How do you feel?",
+  "warning_strip": "In {time}: {what}",
+  "warning_strip_plain": "{time} left"
+ },
+ "examples": [
+  {
+   "name": "the morning routine",
+   "steps": [
+    "Get up",
+    "Toilet and wash hands",
+    "Get dressed 5",
+    "Eat breakfast 15",
+    "Brush teeth 2",
+    "Pack your bag",
+    "Shoes and coat on"
+   ]
+  },
+  {
+   "name": "bedtime",
+   "steps": [
+    "Put on pyjamas",
+    "Brush teeth 2",
+    "Toilet",
+    "Bedtime story 10",
+    "Good night"
+   ]
+  }
+ ],
+ "pictures": {
+  "toothbrush": [
+   "teeth",
+   "tooth",
+   "toothbrush"
+  ],
+  "toilet": [
+   "toilet",
+   "pee",
+   "potty"
+  ],
+  "soap": [
+   "wash hands",
+   "wash your hands",
+   "hands"
+  ],
+  "shower": [
+   "shower",
+   "bath"
+  ],
+  "t-shirt": [
+   "dress",
+   "clothes",
+   "pyjamas",
+   "pajamas"
+  ],
+  "jeans": [
+   "trousers",
+   "pants",
+   "jeans"
+  ],
+  "socks": [
+   "socks"
+  ],
+  "running shoe": [
+   "shoes",
+   "shoe",
+   "sneakers"
+  ],
+  "coat": [
+   "coat",
+   "jacket"
+  ],
+  "bowl with spoon": [
+   "breakfast",
+   "cereal",
+   "porridge"
+  ],
+  "fork and knife with plate": [
+   "dinner",
+   "lunch",
+   "supper",
+   "eat",
+   "meal"
+  ],
+  "green apple": [
+   "fruit",
+   "apple"
+  ],
+  "glass of milk": [
+   "milk",
+   "drink",
+   "water"
+  ],
+  "backpack": [
+   "bag",
+   "backpack",
+   "schoolbag"
+  ],
+  "school": [
+   "school"
+  ],
+  "bus": [
+   "bus"
+  ],
+  "books": [
+   "homework"
+  ],
+  "open book": [
+   "bedtime story",
+   "story",
+   "read",
+   "book"
+  ],
+  "crescent moon": [
+   "good night",
+   "goodnight",
+   "sleep"
+  ],
+  "bed": [
+   "bed",
+   "lie down"
+  ],
+  "sun": [
+   "get up",
+   "good morning",
+   "wake"
+  ],
+  "teddy bear": [
+   "teddy",
+   "cuddle"
+  ],
+  "video game": [
+   "game",
+   "computer",
+   "ipad",
+   "tablet",
+   "screen"
+  ],
+  "television": [
+   "tv",
+   "television",
+   "telly"
+  ],
+  "broom": [
+   "tidy",
+   "clean up"
+  ],
+  "soccer ball": [
+   "football",
+   "soccer",
+   "training"
+  ],
+  "person walking": [
+   "walk"
+  ],
+  "dog": [
+   "dog"
+  ],
+  "artist palette": [
+   "draw",
+   "paint"
+  ],
+  "musical note": [
+   "music",
+   "practice",
+   "practise"
+  ]
+ },
+ "feelings": {
+  "happy": {
+   "name": "Happy",
+   "words": [
+    "happy",
+    "glad",
+    "great",
+    "good mood"
+   ],
+   "reply": [
+    "You feel happy. How lovely.",
+    "You feel happy. That's nice to hear."
+   ]
+  },
+  "sad": {
+   "name": "Sad",
+   "words": [
+    "sad",
+    "upset",
+    "unhappy",
+    "cry",
+    "not good",
+    "bad"
+   ],
+   "reply": "You feel sad. It's okay to feel sad. You can tell a grown-up you feel safe with."
+  },
+  "angry": {
+   "name": "Angry",
+   "words": [
+    "angry",
+    "mad",
+    "cross",
+    "annoyed",
+    "grumpy"
+   ],
+   "reply": "You feel angry. It's okay to get angry. Try breathing slowly down into your tummy a few times."
+  },
+  "scared": {
+   "name": "Scared",
+   "words": [
+    "scared",
+    "afraid",
+    "frightened",
+    "nervous",
+    "worried"
+   ],
+   "reply": "You feel scared. That's okay. Tell a grown-up you feel safe with, so you're not alone with it."
+  },
+  "tired": {
+   "name": "Tired",
+   "words": [
+    "tired",
+    "sleepy",
+    "worn out"
+   ],
+   "reply": "You feel tired. Maybe you need a break, or a little rest."
+  },
+  "calm": {
+   "name": "Calm",
+   "words": [
+    "calm",
+    "relaxed",
+    "okay",
+    "fine"
+   ],
+   "reply": "You feel calm. Lovely."
+  }
+ },
+ "numbers": {
+  "one": 1,
+  "two": 2,
+  "three": 3,
+  "four": 4,
+  "five": 5,
+  "six": 6,
+  "seven": 7,
+  "eight": 8,
+  "nine": 9,
+  "ten": 10,
+  "eleven": 11,
+  "twelve": 12,
+  "thirteen": 13,
+  "fourteen": 14,
+  "fifteen": 15,
+  "sixteen": 16,
+  "seventeen": 17,
+  "eighteen": 18,
+  "nineteen": 19,
+  "twenty": 20,
+  "twenty five": 25,
+  "thirty": 30,
+  "forty": 40,
+  "forty five": 45,
+  "fifty": 50,
+  "sixty": 60,
+  "quarter of an": 15,
+  "half an hour": 30,
+  "an hour": 60,
+  "one hour": 60,
+  "two hours": 120
+ },
+ "days": {
+  "all": "every day",
+  "weekdays": "on weekdays",
+  "weekend": "at weekends"
+ },
+ "panel": {
+  "by_voice": "started by voice or from here"
+ },
+ "and": "and",
+ "of": "{plan} for {person}",
+ "everyone": "everyone"
+}

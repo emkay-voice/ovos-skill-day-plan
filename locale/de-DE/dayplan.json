@@ -1,0 +1,347 @@
+{
+ "say": {
+  "starting": [
+   "Los geht's: {plan}. Es sind {count} Schritte.",
+   "Jetzt kommt: {plan}. {count} Schritte."
+  ],
+  "starting_person": [
+   "Los geht's, {person}: {plan}. Es sind {count} Schritte.",
+   "Jetzt kommt, {person}: {plan}. {count} Schritte."
+  ],
+  "time_for": "Es ist Zeit für: {plan}. Es sind {count} Schritte.",
+  "time_for_person": "{person}, es ist Zeit für: {plan}. Es sind {count} Schritte.",
+  "first_step": "Zuerst: {step}.",
+  "next_step": [
+   "Gut gemacht. Als Nächstes: {step}.",
+   "Prima. Jetzt: {step}.",
+   "Super. Dann: {step}."
+  ],
+  "last_step": [
+   "Letzter Schritt: {step}.",
+   "Und zum Schluss: {step}."
+  ],
+  "skipped": "Das lassen wir aus. Als Nächstes: {step}.",
+  "back": "Zurück zu: {step}.",
+  "again": "Jetzt: {step}.",
+  "resumed": "Wir machen weiter. Jetzt: {step}.",
+  "step_minutes": "Du hast {minutes} Minuten.",
+  "all_done": [
+   "Alles geschafft. Gut gemacht!",
+   "Alle Schritte sind geschafft. Prima!"
+  ],
+  "all_done_person": [
+   "Alles geschafft, {person}. Gut gemacht!",
+   "Alle Schritte sind geschafft, {person}. Prima!"
+  ],
+  "time_up": "Die Zeit für diesen Schritt ist um: {step}. Sag fertig, wenn du so weit bist.",
+  "minute_left": "Noch eine Minute.",
+  "paused": "Der Plan macht Pause. Sag weiter, wenn du so weit bist.",
+  "steps_left": "Es sind noch {count} Schritte.",
+  "one_left": "Das ist der letzte Schritt.",
+  "time_left": "Von diesem Schritt ist noch {time} übrig.",
+  "stopped": "Okay, der Plan ist gestoppt.",
+  "which_person": "Für wen ist dieser Plan: {plan}? {persons}?",
+  "no_plans": "Es gibt noch keine Pläne. Du kannst einen im Kontrollpanel anlegen oder zum Beispiel sagen: füge Zähneputzen zur Morgenroutine hinzu.",
+  "unknown_plan": "Ich kenne keinen Plan mit diesem Namen: {plan}.",
+  "empty_plan": "Dieser Plan hat noch keine Schritte: {plan}.",
+  "plan_steps": "{plan} hat {count} Schritte: {steps}.",
+  "plans_list": "Die Pläne sind: {plans}.",
+  "not_understood": "Das habe ich nicht ganz verstanden. Sag zum Beispiel: füge Zähneputzen zur Morgenroutine hinzu.",
+  "added": "Hinzugefügt zu {plan}: {step}.",
+  "created": "Ich habe einen neuen Plan angelegt, {plan}, mit dem Schritt: {step}.",
+  "not_in_plan": "Das steht nicht in {plan}: {step}.",
+  "removed": "Aus {plan} entfernt: {step}.",
+  "how_long": "In wie vielen Minuten?",
+  "warn_set": "Okay. In {minutes} Minuten ist es Zeit für: {what}. Ich sage Bescheid.",
+  "warn_set_plain": "Okay, ich sage in {minutes} Minuten Bescheid.",
+  "warn_minute": "Noch eine Minute, dann ist es Zeit für: {what}.",
+  "warn_minute_plain": "Noch eine Minute.",
+  "warn_now": "Jetzt ist es Zeit für: {what}.",
+  "warn_now_plain": "Jetzt ist die Zeit um.",
+  "warn_stopped": "Okay, der Countdown ist gestoppt.",
+  "break_start": "Okay, eine Pause von {minutes} Minuten. Ich sage Bescheid, wenn sie vorbei ist.",
+  "break_over": "Die Pause ist vorbei.",
+  "break_over_plan": "Die Pause ist vorbei. Sag weiter, wenn du so weit bist für: {step}.",
+  "feelings_ask": "Wie geht es dir? Froh, traurig, wütend, ängstlich, müde oder ruhig?",
+  "feelings_unsure": "Es ist auch okay, es nicht zu wissen. Du kannst es immer einem Erwachsenen sagen, bei dem du dich sicher fühlst."
+ },
+ "screen": {
+  "left": "noch {time}",
+  "time_up": "Die Zeit ist um",
+  "all_done": "Alles geschafft!",
+  "paused": "Pause",
+  "break": "Pause",
+  "feelings": "Wie geht es dir?",
+  "warning_strip": "In {time}: {what}",
+  "warning_strip_plain": "noch {time}"
+ },
+ "examples": [
+  {
+   "name": "Morgenroutine",
+   "steps": [
+    "Aufstehen",
+    "Toilette und Hände waschen",
+    "Anziehen 5",
+    "Frühstücken 15",
+    "Zähne putzen 2",
+    "Ranzen packen",
+    "Schuhe und Jacke an"
+   ]
+  },
+  {
+   "name": "Schlafenszeit",
+   "steps": [
+    "Schlafanzug anziehen",
+    "Zähne putzen 2",
+    "Toilette",
+    "Gutenachtgeschichte 10",
+    "Gute Nacht"
+   ]
+  }
+ ],
+ "pictures": {
+  "toothbrush": [
+   "zahn",
+   "zähne",
+   "zahnbürst"
+  ],
+  "toilet": [
+   "toilette",
+   "klo",
+   "pipi"
+  ],
+  "soap": [
+   "hände waschen",
+   "hände",
+   "waschen"
+  ],
+  "shower": [
+   "dusch",
+   "bad",
+   "baden"
+  ],
+  "t-shirt": [
+   "anzieh",
+   "kleid",
+   "schlafanzug",
+   "pyjama"
+  ],
+  "jeans": [
+   "hose"
+  ],
+  "socks": [
+   "socken",
+   "strümpfe"
+  ],
+  "running shoe": [
+   "schuh"
+  ],
+  "coat": [
+   "jacke",
+   "mantel"
+  ],
+  "bowl with spoon": [
+   "frühstück",
+   "müsli",
+   "brei"
+  ],
+  "fork and knife with plate": [
+   "abendessen",
+   "mittagessen",
+   "essen",
+   "iss"
+  ],
+  "green apple": [
+   "obst",
+   "apfel"
+  ],
+  "glass of milk": [
+   "milch",
+   "trink",
+   "wasser"
+  ],
+  "backpack": [
+   "ranzen",
+   "tasche",
+   "rucksack",
+   "schulranzen"
+  ],
+  "school": [
+   "schule"
+  ],
+  "bus": [
+   "bus"
+  ],
+  "books": [
+   "hausaufgabe"
+  ],
+  "open book": [
+   "gutenachtgeschichte",
+   "geschichte",
+   "lies",
+   "lesen",
+   "buch"
+  ],
+  "crescent moon": [
+   "gute nacht",
+   "schlaf"
+  ],
+  "bed": [
+   "bett",
+   "hinlegen"
+  ],
+  "sun": [
+   "aufsteh",
+   "guten morgen",
+   "wach"
+  ],
+  "teddy bear": [
+   "teddy",
+   "kuscheltier",
+   "kuscheln"
+  ],
+  "video game": [
+   "spiel",
+   "computer",
+   "ipad",
+   "tablet",
+   "bildschirm"
+  ],
+  "television": [
+   "fernseh",
+   "tv"
+  ],
+  "broom": [
+   "aufräumen",
+   "räum"
+  ],
+  "soccer ball": [
+   "fußball",
+   "training"
+  ],
+  "person walking": [
+   "spaziergang",
+   "spazieren"
+  ],
+  "dog": [
+   "hund"
+  ],
+  "artist palette": [
+   "mal",
+   "zeichne"
+  ],
+  "musical note": [
+   "musik",
+   "üben"
+  ]
+ },
+ "feelings": {
+  "happy": {
+   "name": "Froh",
+   "words": [
+    "froh",
+    "fröhlich",
+    "glücklich",
+    "super"
+   ],
+   "reply": [
+    "Du bist froh. Wie schön.",
+    "Du bist froh. Das ist schön zu hören."
+   ]
+  },
+  "sad": {
+   "name": "Traurig",
+   "words": [
+    "traurig",
+    "weinen",
+    "schlecht",
+    "nicht gut"
+   ],
+   "reply": "Du bist traurig. Es ist okay, traurig zu sein. Erzähl es gern einem Erwachsenen, bei dem du dich sicher fühlst."
+  },
+  "angry": {
+   "name": "Wütend",
+   "words": [
+    "wütend",
+    "sauer",
+    "böse",
+    "genervt"
+   ],
+   "reply": "Du bist wütend. Es ist okay, wütend zu werden. Versuch ein paarmal, langsam in den Bauch zu atmen."
+  },
+  "scared": {
+   "name": "Ängstlich",
+   "words": [
+    "ängstlich",
+    "angst",
+    "nervös",
+    "unsicher"
+   ],
+   "reply": "Du hast Angst. Das ist okay. Erzähl es einem Erwachsenen, bei dem du dich sicher fühlst, damit du nicht allein damit bist."
+  },
+  "tired": {
+   "name": "Müde",
+   "words": [
+    "müde",
+    "schläfrig",
+    "erschöpft"
+   ],
+   "reply": "Du bist müde. Vielleicht brauchst du eine Pause oder ein bisschen Ruhe."
+  },
+  "calm": {
+   "name": "Ruhig",
+   "words": [
+    "ruhig",
+    "entspannt",
+    "okay",
+    "gut"
+   ],
+   "reply": "Du bist ruhig. Schön."
+  }
+ },
+ "numbers": {
+  "eins": 1,
+  "eine": 1,
+  "einer": 1,
+  "zwei": 2,
+  "drei": 3,
+  "vier": 4,
+  "fünf": 5,
+  "sechs": 6,
+  "sieben": 7,
+  "acht": 8,
+  "neun": 9,
+  "zehn": 10,
+  "elf": 11,
+  "zwölf": 12,
+  "dreizehn": 13,
+  "vierzehn": 14,
+  "fünfzehn": 15,
+  "sechzehn": 16,
+  "siebzehn": 17,
+  "achtzehn": 18,
+  "neunzehn": 19,
+  "zwanzig": 20,
+  "fünfundzwanzig": 25,
+  "dreißig": 30,
+  "vierzig": 40,
+  "fünfundvierzig": 45,
+  "fünfzig": 50,
+  "sechzig": 60,
+  "einer viertelstunde": 15,
+  "einer halben stunde": 30,
+  "einer stunde": 60,
+  "zwei stunden": 120
+ },
+ "days": {
+  "all": "jeden Tag",
+  "weekdays": "werktags",
+  "weekend": "am Wochenende"
+ },
+ "panel": {
+  "by_voice": "per Stimme oder von hier gestartet"
+ },
+ "and": "und",
+ "of": "{plan} für {person}",
+ "everyone": "alle"
+}

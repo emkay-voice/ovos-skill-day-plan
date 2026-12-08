@@ -1,0 +1,351 @@
+{
+ "say": {
+  "starting": [
+   "Nu tager vi {plan}. Der er {count} trin.",
+   "Så er det {plan}. {count} trin."
+  ],
+  "starting_person": [
+   "Nu tager vi {plan}, {person}. Der er {count} trin.",
+   "Så er det {plan}, {person}. {count} trin."
+  ],
+  "time_for": "Det er tid til {plan}. Der er {count} trin.",
+  "time_for_person": "{person}, det er tid til {plan}. Der er {count} trin.",
+  "first_step": "Først: {step}.",
+  "next_step": [
+   "Godt klaret. Næste: {step}.",
+   "Flot. Nu: {step}.",
+   "Super. Så: {step}."
+  ],
+  "last_step": [
+   "Sidste trin: {step}.",
+   "Og til sidst: {step}."
+  ],
+  "skipped": "Det springer vi over. Næste: {step}.",
+  "back": "Tilbage til: {step}.",
+  "again": "Nu: {step}.",
+  "resumed": "Vi fortsætter. Nu: {step}.",
+  "step_minutes": "Du har {minutes} minutter.",
+  "all_done": [
+   "Alt er klaret. Godt gået!",
+   "Så er alle trin klaret. Flot!"
+  ],
+  "all_done_person": [
+   "Alt er klaret, {person}. Godt gået!",
+   "Så er alle trin klaret, {person}. Flot!"
+  ],
+  "time_up": "Tiden til {step} er gået. Sig færdig, når du er klar.",
+  "minute_left": "Et minut tilbage.",
+  "paused": "Planen holder pause. Sig fortsæt, når du er klar.",
+  "steps_left": "Der er {count} trin tilbage.",
+  "one_left": "Det er det sidste trin.",
+  "time_left": "Der er {time} tilbage af det her trin.",
+  "stopped": "Okay, planen er stoppet.",
+  "which_person": "Hvis {plan}? {persons}?",
+  "no_plans": "Der er ingen planer endnu. Du kan lave en i kontrolpanelet, eller sige for eksempel: tilføj tandbørstning til morgenrutinen.",
+  "unknown_plan": "Jeg kender ikke en plan, der hedder {plan}.",
+  "empty_plan": "{plan} har ingen trin endnu.",
+  "plan_steps": "{plan} har {count} trin: {steps}.",
+  "plans_list": "Planerne er: {plans}.",
+  "not_understood": "Det forstod jeg ikke helt. Sig for eksempel: tilføj tandbørstning til morgenrutinen.",
+  "added": "{step} er sat på {plan}.",
+  "created": "Jeg har lavet en ny plan, {plan}, med {step}.",
+  "not_in_plan": "{step} står ikke i {plan}.",
+  "removed": "{step} er taget af {plan}.",
+  "how_long": "Om hvor mange minutter?",
+  "warn_set": "Okay. Om {minutes} minutter er det tid til at {what}. Jeg siger til.",
+  "warn_set_plain": "Okay, jeg siger til om {minutes} minutter.",
+  "warn_minute": "Et minut endnu, så er det tid til at {what}.",
+  "warn_minute_plain": "Et minut endnu.",
+  "warn_now": "Nu er det tid til at {what}.",
+  "warn_now_plain": "Nu er tiden gået.",
+  "warn_stopped": "Okay, nedtællingen er stoppet.",
+  "break_start": "Okay, en pause på {minutes} minutter. Jeg siger til, når den er slut.",
+  "break_over": "Pausen er slut.",
+  "break_over_plan": "Pausen er slut. Sig fortsæt, når du er klar til {step}.",
+  "feelings_ask": "Hvordan har du det? Glad, ked af det, vred, bange, træt eller rolig?",
+  "feelings_unsure": "Det er også okay ikke at vide det. Du kan altid sige det til en voksen, du er tryg ved."
+ },
+ "screen": {
+  "left": "{time} tilbage",
+  "time_up": "Tiden er gået",
+  "all_done": "Alt er klaret!",
+  "paused": "Pause",
+  "break": "Pause",
+  "feelings": "Hvordan har du det?",
+  "warning_strip": "Om {time}: {what}",
+  "warning_strip_plain": "{time} tilbage"
+ },
+ "examples": [
+  {
+   "name": "morgenrutinen",
+   "steps": [
+    "Stå op",
+    "Tisse og vaske hænder",
+    "Tag tøj på 5",
+    "Spis morgenmad 15",
+    "Børst tænder 2",
+    "Pak tasken",
+    "Sko og jakke på"
+   ]
+  },
+  {
+   "name": "sengetid",
+   "steps": [
+    "Tag nattøj på",
+    "Børst tænder 2",
+    "Tisse",
+    "Godnathistorie 10",
+    "Godnat"
+   ]
+  }
+ ],
+ "pictures": {
+  "toothbrush": [
+   "tand",
+   "tænder",
+   "tandbørst"
+  ],
+  "toilet": [
+   "toilet",
+   "tisse",
+   "tis"
+  ],
+  "soap": [
+   "vask hænder",
+   "vaske hænder",
+   "hænder"
+  ],
+  "shower": [
+   "bad",
+   "brusebad",
+   "brus"
+  ],
+  "t-shirt": [
+   "tøj",
+   "nattøj",
+   "klæd",
+   "påklæd"
+  ],
+  "jeans": [
+   "bukser"
+  ],
+  "socks": [
+   "strømper"
+  ],
+  "running shoe": [
+   "sko"
+  ],
+  "coat": [
+   "jakke",
+   "overtøj",
+   "frakke",
+   "flyverdragt"
+  ],
+  "bowl with spoon": [
+   "morgenmad",
+   "havregryn",
+   "cornflakes"
+  ],
+  "fork and knife with plate": [
+   "aftensmad",
+   "frokost",
+   "middag",
+   "spis",
+   "mad"
+  ],
+  "green apple": [
+   "frugt",
+   "æble"
+  ],
+  "glass of milk": [
+   "mælk",
+   "drik",
+   "vand"
+  ],
+  "backpack": [
+   "taske",
+   "skoletaske",
+   "rygsæk"
+  ],
+  "school": [
+   "skole"
+  ],
+  "bus": [
+   "bus"
+  ],
+  "books": [
+   "lektie"
+  ],
+  "open book": [
+   "godnathistorie",
+   "historie",
+   "læs",
+   "bog"
+  ],
+  "crescent moon": [
+   "godnat",
+   "sov",
+   "sove"
+  ],
+  "bed": [
+   "seng",
+   "læg dig"
+  ],
+  "sun": [
+   "stå op",
+   "godmorgen",
+   "vågn"
+  ],
+  "teddy bear": [
+   "bamse",
+   "putte"
+  ],
+  "video game": [
+   "spil",
+   "computer",
+   "ipad",
+   "tablet",
+   "skærm"
+  ],
+  "television": [
+   "fjernsyn",
+   "tv"
+  ],
+  "broom": [
+   "ryd op",
+   "oprydning",
+   "rydde"
+  ],
+  "soccer ball": [
+   "fodbold",
+   "træning"
+  ],
+  "person walking": [
+   "gåtur",
+   "gå tur"
+  ],
+  "dog": [
+   "hund"
+  ],
+  "artist palette": [
+   "tegn",
+   "mal"
+  ],
+  "musical note": [
+   "musik",
+   "spil på",
+   "øv"
+  ]
+ },
+ "feelings": {
+  "happy": {
+   "name": "Glad",
+   "words": [
+    "glad",
+    "godt humør",
+    "super"
+   ],
+   "reply": [
+    "Du er glad. Hvor dejligt.",
+    "Du er glad. Det er rart at høre."
+   ]
+  },
+  "sad": {
+   "name": "Ked af det",
+   "words": [
+    "ked af det",
+    "ked",
+    "trist",
+    "græd",
+    "dårligt",
+    "ikke godt"
+   ],
+   "reply": "Du er ked af det. Det er okay at være ked af det. Fortæl det gerne til en voksen, du er tryg ved."
+  },
+  "angry": {
+   "name": "Vred",
+   "words": [
+    "vred",
+    "sur",
+    "gal",
+    "arrig",
+    "irriteret"
+   ],
+   "reply": "Du er vred. Det er okay at blive vred. Prøv at trække vejret langsomt ned i maven et par gange."
+  },
+  "scared": {
+   "name": "Bange",
+   "words": [
+    "bange",
+    "nervøs",
+    "utryg",
+    "urolig"
+   ],
+   "reply": "Du er bange. Det er okay. Fortæl det til en voksen, du er tryg ved, så du ikke er alene med det."
+  },
+  "tired": {
+   "name": "Træt",
+   "words": [
+    "træt",
+    "søvnig",
+    "udmattet"
+   ],
+   "reply": "Du er træt. Måske har du brug for en pause eller at hvile dig lidt."
+  },
+  "calm": {
+   "name": "Rolig",
+   "words": [
+    "rolig",
+    "afslappet",
+    "okay",
+    "fin"
+   ],
+   "reply": "Du er rolig. Dejligt."
+  }
+ },
+ "numbers": {
+  "en": 1,
+  "et": 1,
+  "to": 2,
+  "tre": 3,
+  "fire": 4,
+  "fem": 5,
+  "seks": 6,
+  "syv": 7,
+  "otte": 8,
+  "ni": 9,
+  "ti": 10,
+  "elleve": 11,
+  "tolv": 12,
+  "tretten": 13,
+  "fjorten": 14,
+  "femten": 15,
+  "seksten": 16,
+  "sytten": 17,
+  "atten": 18,
+  "nitten": 19,
+  "tyve": 20,
+  "femogtyve": 25,
+  "tredive": 30,
+  "fyrre": 40,
+  "femogfyrre": 45,
+  "halvtreds": 50,
+  "tres": 60,
+  "et kvarter": 15,
+  "en halv time": 30,
+  "en time": 60,
+  "halvanden time": 90,
+  "to timer": 120
+ },
+ "days": {
+  "all": "hver dag",
+  "weekdays": "på hverdage",
+  "weekend": "i weekenden"
+ },
+ "panel": {
+  "by_voice": "startes med stemmen eller herfra"
+ },
+ "and": "og",
+ "of": "{plan} for {person}",
+ "everyone": "alle"
+}

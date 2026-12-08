@@ -1,0 +1,356 @@
+{
+ "say": {
+  "starting": [
+   "Si comincia: {plan}. Ci sono {count} passi.",
+   "Ora tocca a questo: {plan}. {count} passi."
+  ],
+  "starting_person": [
+   "Si comincia, {person}: {plan}. Ci sono {count} passi.",
+   "Ora tocca a te, {person}: {plan}. {count} passi."
+  ],
+  "time_for": "È ora: {plan}. Ci sono {count} passi.",
+  "time_for_person": "{person}, è ora: {plan}. Ci sono {count} passi.",
+  "first_step": "Prima: {step}.",
+  "next_step": [
+   "Bravo. Il prossimo: {step}.",
+   "Ottimo. Ora: {step}.",
+   "Benissimo. Poi: {step}."
+  ],
+  "last_step": [
+   "Ultimo passo: {step}.",
+   "E per finire: {step}."
+  ],
+  "skipped": "Lo saltiamo. Il prossimo: {step}.",
+  "back": "Torniamo a: {step}.",
+  "again": "Ora: {step}.",
+  "resumed": "Andiamo avanti. Ora: {step}.",
+  "step_minutes": "Hai {minutes} minuti.",
+  "all_done": [
+   "Tutto fatto. Bravo!",
+   "Tutti i passi sono fatti. Ottimo!"
+  ],
+  "all_done_person": [
+   "Tutto fatto, {person}. Bravo!",
+   "Tutti i passi sono fatti, {person}. Ottimo!"
+  ],
+  "time_up": "Il tempo per questo passo è finito: {step}. Di' fatto quando sei pronto.",
+  "minute_left": "Ancora un minuto.",
+  "paused": "Il piano è in pausa. Di' continua quando sei pronto.",
+  "steps_left": "Mancano {count} passi.",
+  "one_left": "Questo è l'ultimo passo.",
+  "time_left": "Mancano {time} per questo passo.",
+  "stopped": "Va bene, il piano è fermo.",
+  "which_person": "Per chi è questo piano: {plan}? {persons}?",
+  "no_plans": "Non ci sono ancora piani. Puoi crearne uno nel pannello di controllo, oppure dire per esempio: aggiungi lavarsi i denti alla routine del mattino.",
+  "unknown_plan": "Non conosco nessun piano con questo nome: {plan}.",
+  "empty_plan": "Questo piano non ha ancora passi: {plan}.",
+  "plan_steps": "{plan} ha {count} passi: {steps}.",
+  "plans_list": "I piani sono: {plans}.",
+  "not_understood": "Non ho capito bene. Di' per esempio: aggiungi lavarsi i denti alla routine del mattino.",
+  "added": "Aggiunto a questo piano, {plan}: {step}.",
+  "created": "Ho creato un piano nuovo, {plan}, con il passo: {step}.",
+  "not_in_plan": "Non c'è in questo piano, {plan}: {step}.",
+  "removed": "Tolto da questo piano, {plan}: {step}.",
+  "how_long": "Tra quanti minuti?",
+  "warn_set": "Va bene. Tra {minutes} minuti sarà ora di: {what}. Te lo dico io.",
+  "warn_set_plain": "Va bene, te lo dico tra {minutes} minuti.",
+  "warn_minute": "Ancora un minuto, poi sarà ora di: {what}.",
+  "warn_minute_plain": "Ancora un minuto.",
+  "warn_now": "Ora è il momento di: {what}.",
+  "warn_now_plain": "Il tempo è finito.",
+  "warn_stopped": "Va bene, il conto alla rovescia è fermo.",
+  "break_start": "Va bene, una pausa di {minutes} minuti. Ti dico io quando è finita.",
+  "break_over": "La pausa è finita.",
+  "break_over_plan": "La pausa è finita. Di' continua quando sei pronto per: {step}.",
+  "feelings_ask": "Come ti senti? Contento, triste, arrabbiato, spaventato, stanco o tranquillo?",
+  "feelings_unsure": "Va bene anche non saperlo. Puoi sempre dirlo a un adulto con cui ti senti al sicuro."
+ },
+ "screen": {
+  "left": "mancano {time}",
+  "time_up": "Tempo finito",
+  "all_done": "Tutto fatto!",
+  "paused": "Pausa",
+  "break": "Pausa",
+  "feelings": "Come ti senti?",
+  "warning_strip": "Tra {time}: {what}",
+  "warning_strip_plain": "mancano {time}"
+ },
+ "examples": [
+  {
+   "name": "la routine del mattino",
+   "steps": [
+    "Alzarsi",
+    "Bagno e lavarsi le mani",
+    "Vestirsi 5",
+    "Colazione 15",
+    "Lavarsi i denti 2",
+    "Preparare lo zaino",
+    "Scarpe e giacca"
+   ]
+  },
+  {
+   "name": "l'ora della nanna",
+   "steps": [
+    "Mettere il pigiama",
+    "Lavarsi i denti 2",
+    "Bagno",
+    "Favola della buonanotte 10",
+    "Buonanotte"
+   ]
+  }
+ ],
+ "pictures": {
+  "toothbrush": [
+   "dente",
+   "denti",
+   "spazzolino"
+  ],
+  "toilet": [
+   "bagno",
+   "pipì",
+   "gabinetto",
+   "vasino"
+  ],
+  "soap": [
+   "lavarsi le mani",
+   "mani"
+  ],
+  "shower": [
+   "doccia",
+   "vasca"
+  ],
+  "t-shirt": [
+   "vestir",
+   "vesti",
+   "pigiama"
+  ],
+  "jeans": [
+   "pantaloni"
+  ],
+  "socks": [
+   "calzini"
+  ],
+  "running shoe": [
+   "scarpe",
+   "scarpa"
+  ],
+  "coat": [
+   "giacca",
+   "cappotto",
+   "giubbotto"
+  ],
+  "bowl with spoon": [
+   "colazione",
+   "cereali"
+  ],
+  "fork and knife with plate": [
+   "cena",
+   "pranzo",
+   "mangiare",
+   "mangia"
+  ],
+  "green apple": [
+   "frutta",
+   "mela"
+  ],
+  "glass of milk": [
+   "latte",
+   "bere",
+   "bevi",
+   "acqua"
+  ],
+  "backpack": [
+   "zaino",
+   "cartella",
+   "borsa"
+  ],
+  "school": [
+   "scuola"
+  ],
+  "bus": [
+   "autobus",
+   "scuolabus"
+  ],
+  "books": [
+   "compiti"
+  ],
+  "open book": [
+   "favola",
+   "storia",
+   "leggere",
+   "leggi",
+   "libro"
+  ],
+  "crescent moon": [
+   "buonanotte",
+   "nanna",
+   "dormire",
+   "dormi"
+  ],
+  "bed": [
+   "letto",
+   "sdraiati"
+  ],
+  "sun": [
+   "alzarsi",
+   "alzati",
+   "buongiorno",
+   "sveglia"
+  ],
+  "teddy bear": [
+   "peluche",
+   "orsacchiotto",
+   "coccole"
+  ],
+  "video game": [
+   "gioco",
+   "videogioco",
+   "console",
+   "computer",
+   "ipad",
+   "tablet",
+   "schermo"
+  ],
+  "television": [
+   "tv",
+   "televisione"
+  ],
+  "broom": [
+   "riordin",
+   "metti in ordine"
+  ],
+  "soccer ball": [
+   "calcio",
+   "allenamento"
+  ],
+  "person walking": [
+   "passeggiata"
+  ],
+  "dog": [
+   "cane"
+  ],
+  "artist palette": [
+   "disegn",
+   "diping"
+  ],
+  "musical note": [
+   "musica",
+   "esercit"
+  ]
+ },
+ "feelings": {
+  "happy": {
+   "name": "Contento",
+   "words": [
+    "contento",
+    "contenta",
+    "felice",
+    "allegro",
+    "allegra"
+   ],
+   "reply": [
+    "Sei contento. Che bello.",
+    "Sei contento. Mi fa piacere sentirlo."
+   ]
+  },
+  "sad": {
+   "name": "Triste",
+   "words": [
+    "triste",
+    "piango",
+    "piangere",
+    "non bene",
+    "male"
+   ],
+   "reply": "Sei triste. Va bene essere tristi. Puoi dirlo a un adulto con cui ti senti al sicuro."
+  },
+  "angry": {
+   "name": "Arrabbiato",
+   "words": [
+    "arrabbiato",
+    "arrabbiata",
+    "furioso",
+    "irritato"
+   ],
+   "reply": "Sei arrabbiato. Va bene arrabbiarsi. Prova a respirare piano fino alla pancia qualche volta."
+  },
+  "scared": {
+   "name": "Spaventato",
+   "words": [
+    "spaventato",
+    "spaventata",
+    "paura",
+    "nervoso",
+    "preoccupato"
+   ],
+   "reply": "Hai paura. Va bene. Dillo a un adulto con cui ti senti al sicuro, così non sei solo."
+  },
+  "tired": {
+   "name": "Stanco",
+   "words": [
+    "stanco",
+    "stanca",
+    "sonno",
+    "sfinito"
+   ],
+   "reply": "Sei stanco. Forse ti serve una pausa, o riposare un po'."
+  },
+  "calm": {
+   "name": "Tranquillo",
+   "words": [
+    "tranquillo",
+    "tranquilla",
+    "calmo",
+    "calma",
+    "bene"
+   ],
+   "reply": "Sei tranquillo. Che bello."
+  }
+ },
+ "numbers": {
+  "uno": 1,
+  "un": 1,
+  "una": 1,
+  "due": 2,
+  "tre": 3,
+  "quattro": 4,
+  "cinque": 5,
+  "sei": 6,
+  "sette": 7,
+  "otto": 8,
+  "nove": 9,
+  "dieci": 10,
+  "undici": 11,
+  "dodici": 12,
+  "tredici": 13,
+  "quattordici": 14,
+  "quindici": 15,
+  "sedici": 16,
+  "diciassette": 17,
+  "diciotto": 18,
+  "diciannove": 19,
+  "venti": 20,
+  "venticinque": 25,
+  "trenta": 30,
+  "quaranta": 40,
+  "quarantacinque": 45,
+  "cinquanta": 50,
+  "sessanta": 60,
+  "un quarto d ora": 15,
+  "quarto d ora": 15,
+  "mezz ora": 30,
+  "un ora": 60,
+  "due ore": 120
+ },
+ "days": {
+  "all": "ogni giorno",
+  "weekdays": "nei giorni feriali",
+  "weekend": "nel fine settimana"
+ },
+ "panel": {
+  "by_voice": "si avvia con la voce o da qui"
+ },
+ "and": "e",
+ "of": "{plan} di {person}",
+ "everyone": "tutti"
+}

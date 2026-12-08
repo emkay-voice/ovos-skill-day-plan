@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-day-plan.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-day-plan",
+  "package_name": "ovos-skill-day-plan",
+  "pip_spec": "ovos-skill-day-plan",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Plan de la journée",
+  "description": "Les routines de la journée à l'écran, une étape à la fois : le matin, après l'école, le coucher. Des images et des mots, « fini » à chaque étape, un avertissement avec compte à rebours avant un changement, des pauses et de l'aide pour mettre des mots sur les émotions. Pour toutes les familles – rien n'est gardé sur qui l'utilise ni pourquoi.",
+  "examples": [
+    "lance la routine du matin",
+    "fini",
+    "qu'est-ce que je fais maintenant",
+    "ajoute se brosser les dents à l'heure du coucher",
+    "dans cinq minutes on doit éteindre le jeu",
+    "j'ai besoin d'une pause",
+    "je veux dire comment je me sens",
+    "quels plans avons-nous"
+  ],
+  "tags": [
+    "emkay",
+    "plan-de-journee",
+    "routines",
+    "enfants",
+    "structure",
+    "visuel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-day-plan/main/icon.png"
+}

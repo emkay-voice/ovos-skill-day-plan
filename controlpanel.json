@@ -1,0 +1,198 @@
+{
+ "controlpanel": 1,
+ "id": "day-plan",
+ "title": "dayplan.title",
+ "group": "everyday",
+ "order": 55,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.day_plan.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "dayplan.intro"
+  },
+  {
+   "type": "status",
+   "heading": "dayplan.now",
+   "query": "ovos.day_plan.status",
+   "show": "plan",
+   "refresh": 5,
+   "rows": [
+    {
+     "label": "dayplan.now.plan",
+     "value": "{plan}"
+    },
+    {
+     "label": "dayplan.now.step",
+     "value": "{step}"
+    }
+   ],
+   "actions": [
+    {
+     "label": "common.stop",
+     "send": "ovos.day_plan.stop"
+    }
+   ]
+  },
+  {
+   "type": "status",
+   "query": "ovos.day_plan.status",
+   "show": "warning",
+   "refresh": 5,
+   "rows": [
+    {
+     "label": "dayplan.now.warning",
+     "value": "{warning}"
+    }
+   ],
+   "actions": [
+    {
+     "label": "common.stop",
+     "send": "ovos.day_plan.stop"
+    }
+   ]
+  },
+  {
+   "type": "status",
+   "query": "ovos.day_plan.status",
+   "show": "break",
+   "refresh": 5,
+   "rows": [
+    {
+     "label": "dayplan.now.break",
+     "value": "{break}"
+    }
+   ],
+   "actions": [
+    {
+     "label": "common.stop",
+     "send": "ovos.day_plan.stop"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "heading": "dayplan.plans",
+   "query": "ovos.day_plan.plans",
+   "key": "id",
+   "title": "{name}",
+   "text": "{steps}",
+   "meta": "dayplan.when",
+   "empty": "dayplan.plans.empty",
+   "refresh": 10,
+   "actions": [
+    {
+     "label": "dayplan.start",
+     "send": "ovos.day_plan.start",
+     "done": "dayplan.started"
+    },
+    {
+     "label": "dayplan.delete",
+     "send": "ovos.day_plan.delete",
+     "confirm": "dayplan.delete.sure"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "heading": "dayplan.new",
+   "text": "dayplan.new.text"
+  },
+  {
+   "type": "form",
+   "save": {
+    "send": "ovos.day_plan.save",
+    "label": "dayplan.save"
+   },
+   "fields": [
+    {
+     "name": "name",
+     "label": "dayplan.f.name",
+     "hint": "dayplan.f.name.hint",
+     "required": true,
+     "max_length": 80
+    },
+    {
+     "name": "person",
+     "label": "dayplan.f.person",
+     "hint": "dayplan.f.person.hint",
+     "max_length": 80
+    },
+    {
+     "name": "at",
+     "label": "dayplan.f.at",
+     "hint": "dayplan.f.at.hint",
+     "max_length": 5
+    },
+    {
+     "name": "days",
+     "label": "dayplan.f.days",
+     "type": "select",
+     "default": "all",
+     "options": [
+      {
+       "value": "all",
+       "label": "dayplan.days.all"
+      },
+      {
+       "value": "weekdays",
+       "label": "dayplan.days.weekdays"
+      },
+      {
+       "value": "weekend",
+       "label": "dayplan.days.weekend"
+      }
+     ]
+    },
+    {
+     "name": "steps",
+     "label": "dayplan.f.steps",
+     "hint": "dayplan.f.steps.hint",
+     "type": "lines",
+     "required": true,
+     "max_length": 2000
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "dayplan.settings",
+   "advanced": true,
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "show_pictures",
+     "label": "dayplan.s.show_pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "break_minutes",
+     "label": "dayplan.s.break_minutes",
+     "type": "number",
+     "min": 1,
+     "max": 60,
+     "default": 5
+    },
+    {
+     "name": "warn_minute",
+     "label": "dayplan.s.warn_minute",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "use_hygge",
+     "label": "dayplan.s.use_hygge",
+     "type": "checkbox",
+     "default": true
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "dayplan.privacy"
+  }
+ ]
+}

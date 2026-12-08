@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-day-plan.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-day-plan",
+  "package_name": "ovos-skill-day-plan",
+  "pip_spec": "ovos-skill-day-plan",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dagplan",
+  "description": "De routines van de dag op het scherm, stap voor stap: 's ochtends, na school, bedtijd. Plaatjes en woorden, »klaar« bij elke stap, een waarschuwing met aftellen voor een wissel, pauzes en hulp om gevoelens onder woorden te brengen. Voor elk gezin – er wordt niets bewaard over wie het gebruikt of waarom.",
+  "examples": [
+    "start de ochtendroutine",
+    "klaar",
+    "wat moet ik nu doen",
+    "voeg tandenpoetsen toe aan bedtijd",
+    "over vijf minuten moeten we het spel uitzetten",
+    "ik heb een pauze nodig",
+    "ik wil zeggen hoe ik me voel",
+    "welke plannen hebben we"
+  ],
+  "tags": [
+    "emkay",
+    "dagplan",
+    "routines",
+    "kinderen",
+    "structuur",
+    "visueel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-day-plan/main/icon.png"
+}

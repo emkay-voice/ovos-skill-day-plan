@@ -1,0 +1,352 @@
+{
+ "say": {
+  "starting": [
+   "Som-hi: {plan}. Hi ha {count} passos.",
+   "Ara toca: {plan}. {count} passos."
+  ],
+  "starting_person": [
+   "Som-hi, {person}: {plan}. Hi ha {count} passos.",
+   "Ara toca, {person}: {plan}. {count} passos."
+  ],
+  "time_for": "És l'hora: {plan}. Hi ha {count} passos.",
+  "time_for_person": "{person}, és l'hora: {plan}. Hi ha {count} passos.",
+  "first_step": "Primer: {step}.",
+  "next_step": [
+   "Molt bé. El següent: {step}.",
+   "Genial. Ara: {step}.",
+   "Fantàstic. Després: {step}."
+  ],
+  "last_step": [
+   "Últim pas: {step}.",
+   "I per acabar: {step}."
+  ],
+  "skipped": "Ens el saltem. El següent: {step}.",
+  "back": "Tornem a: {step}.",
+  "again": "Ara: {step}.",
+  "resumed": "Continuem. Ara: {step}.",
+  "step_minutes": "Tens {minutes} minuts.",
+  "all_done": [
+   "Tot fet. Molt bé!",
+   "Ja estan tots els passos. Genial!"
+  ],
+  "all_done_person": [
+   "Tot fet, {person}. Molt bé!",
+   "Ja estan tots els passos, {person}. Genial!"
+  ],
+  "time_up": "S'ha acabat el temps d'aquest pas: {step}. Digues llest quan estiguis a punt.",
+  "minute_left": "Queda un minut.",
+  "paused": "El pla està en pausa. Digues continua quan estiguis a punt.",
+  "steps_left": "Queden {count} passos.",
+  "one_left": "Aquest és l'últim pas.",
+  "time_left": "Queden {time} d'aquest pas.",
+  "stopped": "D'acord, el pla s'ha aturat.",
+  "which_person": "Per a qui és aquest pla: {plan}? {persons}?",
+  "no_plans": "Encara no hi ha plans. En pots crear un al tauler de control, o dir per exemple: afegeix rentar-se les dents a la rutina del matí.",
+  "unknown_plan": "No conec cap pla amb aquest nom: {plan}.",
+  "empty_plan": "Aquest pla encara no té passos: {plan}.",
+  "plan_steps": "{plan} té {count} passos: {steps}.",
+  "plans_list": "Els plans són: {plans}.",
+  "not_understood": "No ho he entès bé. Digues per exemple: afegeix rentar-se les dents a la rutina del matí.",
+  "added": "Afegit a aquest pla, {plan}: {step}.",
+  "created": "He creat un pla nou, {plan}, amb el pas: {step}.",
+  "not_in_plan": "Això no és en aquest pla, {plan}: {step}.",
+  "removed": "Tret d'aquest pla, {plan}: {step}.",
+  "how_long": "D'aquí a quants minuts?",
+  "warn_set": "D'acord. D'aquí a {minutes} minuts serà l'hora de: {what}. T'avisaré.",
+  "warn_set_plain": "D'acord, t'aviso d'aquí a {minutes} minuts.",
+  "warn_minute": "Un minut més i serà l'hora de: {what}.",
+  "warn_minute_plain": "Un minut més.",
+  "warn_now": "Ara és l'hora de: {what}.",
+  "warn_now_plain": "S'ha acabat el temps.",
+  "warn_stopped": "D'acord, el compte enrere s'ha aturat.",
+  "break_start": "D'acord, una pausa de {minutes} minuts. T'avisaré quan s'acabi.",
+  "break_over": "La pausa s'ha acabat.",
+  "break_over_plan": "La pausa s'ha acabat. Digues continua quan estiguis a punt per a: {step}.",
+  "feelings_ask": "Com et sents? Content, trist, enfadat, espantat, cansat o tranquil?",
+  "feelings_unsure": "També està bé no saber-ho. Sempre ho pots explicar a un adult amb qui et sentis segur."
+ },
+ "screen": {
+  "left": "queden {time}",
+  "time_up": "S'ha acabat el temps",
+  "all_done": "Tot fet!",
+  "paused": "Pausa",
+  "break": "Pausa",
+  "feelings": "Com et sents?",
+  "warning_strip": "D'aquí a {time}: {what}",
+  "warning_strip_plain": "queden {time}"
+ },
+ "examples": [
+  {
+   "name": "la rutina del matí",
+   "steps": [
+    "Llevar-se",
+    "Lavabo i rentar-se les mans",
+    "Vestir-se 5",
+    "Esmorzar 15",
+    "Rentar-se les dents 2",
+    "Preparar la motxilla",
+    "Sabates i abric"
+   ]
+  },
+  {
+   "name": "l'hora d'anar a dormir",
+   "steps": [
+    "Posar-se el pijama",
+    "Rentar-se les dents 2",
+    "Lavabo",
+    "Conte 10",
+    "Bona nit"
+   ]
+  }
+ ],
+ "pictures": {
+  "toothbrush": [
+   "dent",
+   "dents",
+   "raspall"
+  ],
+  "toilet": [
+   "lavabo",
+   "pipí",
+   "vàter"
+  ],
+  "soap": [
+   "rentar se les mans",
+   "mans"
+  ],
+  "shower": [
+   "dutxa",
+   "bany"
+  ],
+  "t-shirt": [
+   "vestir",
+   "roba",
+   "pijama"
+  ],
+  "jeans": [
+   "pantalons"
+  ],
+  "socks": [
+   "mitjons"
+  ],
+  "running shoe": [
+   "sabata",
+   "sabates",
+   "bambes"
+  ],
+  "coat": [
+   "abric",
+   "jaqueta"
+  ],
+  "bowl with spoon": [
+   "esmorz",
+   "cereals"
+  ],
+  "fork and knife with plate": [
+   "sopar",
+   "dinar",
+   "menjar",
+   "menja"
+  ],
+  "green apple": [
+   "fruita",
+   "poma"
+  ],
+  "glass of milk": [
+   "llet",
+   "beure",
+   "beu",
+   "aigua"
+  ],
+  "backpack": [
+   "motxilla",
+   "bossa"
+  ],
+  "school": [
+   "escola"
+  ],
+  "bus": [
+   "autobús",
+   "bus"
+  ],
+  "books": [
+   "deures"
+  ],
+  "open book": [
+   "conte",
+   "llegir",
+   "llegeix",
+   "llibre"
+  ],
+  "crescent moon": [
+   "bona nit",
+   "dormir",
+   "dorm"
+  ],
+  "bed": [
+   "llit",
+   "anar al llit"
+  ],
+  "sun": [
+   "llevar",
+   "bon dia",
+   "desperta"
+  ],
+  "teddy bear": [
+   "peluix",
+   "ninot"
+  ],
+  "video game": [
+   "joc",
+   "videojoc",
+   "consola",
+   "ordinador",
+   "ipad",
+   "tauleta",
+   "pantalla"
+  ],
+  "television": [
+   "tele",
+   "televisió"
+  ],
+  "broom": [
+   "endreçar",
+   "endreça",
+   "recollir"
+  ],
+  "soccer ball": [
+   "futbol",
+   "entrenament"
+  ],
+  "person walking": [
+   "passeig",
+   "passejar"
+  ],
+  "dog": [
+   "gos"
+  ],
+  "artist palette": [
+   "dibuix",
+   "pintar",
+   "pinta"
+  ],
+  "musical note": [
+   "música",
+   "practicar"
+  ]
+ },
+ "feelings": {
+  "happy": {
+   "name": "Content",
+   "words": [
+    "content",
+    "contenta",
+    "feliç",
+    "alegre"
+   ],
+   "reply": [
+    "Estàs content. Que bé.",
+    "Estàs content. M'alegra sentir-ho."
+   ]
+  },
+  "sad": {
+   "name": "Trist",
+   "words": [
+    "trist",
+    "trista",
+    "plorar",
+    "ploro",
+    "malament"
+   ],
+   "reply": "Estàs trist. Està bé estar trist. Ho pots explicar a un adult amb qui et sentis segur."
+  },
+  "angry": {
+   "name": "Enfadat",
+   "words": [
+    "enfadat",
+    "enfadada",
+    "empipat",
+    "furiós",
+    "molest"
+   ],
+   "reply": "Estàs enfadat. Està bé enfadar-se. Prova de respirar a poc a poc fins a la panxa unes quantes vegades."
+  },
+  "scared": {
+   "name": "Espantat",
+   "words": [
+    "espantat",
+    "espantada",
+    "por",
+    "nerviós",
+    "preocupat"
+   ],
+   "reply": "Tens por. Està bé. Explica-ho a un adult amb qui et sentis segur, perquè no estiguis sol amb això."
+  },
+  "tired": {
+   "name": "Cansat",
+   "words": [
+    "cansat",
+    "cansada",
+    "son",
+    "esgotat"
+   ],
+   "reply": "Estàs cansat. Potser necessites una pausa, o descansar una mica."
+  },
+  "calm": {
+   "name": "Tranquil",
+   "words": [
+    "tranquil",
+    "tranquil·la",
+    "relaxat",
+    "bé"
+   ],
+   "reply": "Estàs tranquil. Que bé."
+  }
+ },
+ "numbers": {
+  "un": 1,
+  "una": 1,
+  "dos": 2,
+  "dues": 2,
+  "tres": 3,
+  "quatre": 4,
+  "cinc": 5,
+  "sis": 6,
+  "set": 7,
+  "vuit": 8,
+  "nou": 9,
+  "deu": 10,
+  "onze": 11,
+  "dotze": 12,
+  "tretze": 13,
+  "catorze": 14,
+  "quinze": 15,
+  "setze": 16,
+  "disset": 17,
+  "divuit": 18,
+  "dinou": 19,
+  "vint": 20,
+  "vint i cinc": 25,
+  "trenta": 30,
+  "quaranta": 40,
+  "quaranta cinc": 45,
+  "cinquanta": 50,
+  "seixanta": 60,
+  "un quart d hora": 15,
+  "quart d hora": 15,
+  "mitja hora": 30,
+  "una hora": 60,
+  "dues hores": 120
+ },
+ "days": {
+  "all": "cada dia",
+  "weekdays": "entre setmana",
+  "weekend": "el cap de setmana"
+ },
+ "panel": {
+  "by_voice": "es comença amb la veu o des d'aquí"
+ },
+ "and": "i",
+ "of": "{plan} de {person}",
+ "everyone": "tothom"
+}

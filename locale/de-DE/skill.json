@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-day-plan.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-day-plan",
+  "package_name": "ovos-skill-day-plan",
+  "pip_spec": "ovos-skill-day-plan",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Tagesplan",
+  "description": "Die Routinen des Tages auf dem Bildschirm, Schritt für Schritt: morgens, nach der Schule, zur Schlafenszeit. Bilder und Worte, »fertig« für jeden Schritt, eine Vorwarnung mit Countdown vor einem Wechsel, Pausen und Hilfe, Gefühle in Worte zu fassen. Für jede Familie – nichts wird darüber gespeichert, wer ihn nutzt oder warum.",
+  "examples": [
+    "starte die Morgenroutine",
+    "fertig",
+    "was muss ich jetzt machen",
+    "füge Zähneputzen zur Schlafenszeit hinzu",
+    "in fünf Minuten müssen wir das Spiel ausmachen",
+    "ich brauche eine Pause",
+    "ich will sagen wie es mir geht",
+    "welche Pläne haben wir"
+  ],
+  "tags": [
+    "emkay",
+    "tagesplan",
+    "routinen",
+    "kinder",
+    "struktur",
+    "visuell"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-day-plan/main/icon.png"
+}

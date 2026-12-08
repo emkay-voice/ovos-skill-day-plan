@@ -1,0 +1,342 @@
+{
+ "say": {
+  "starting": [
+   "Nu tar vi {plan}. Det är {count} steg.",
+   "Då kör vi: {plan}. {count} steg."
+  ],
+  "starting_person": [
+   "Nu tar vi {plan}, {person}. Det är {count} steg.",
+   "Då kör vi, {person}: {plan}. {count} steg."
+  ],
+  "time_for": "Det är dags för {plan}. Det är {count} steg.",
+  "time_for_person": "{person}, det är dags för {plan}. Det är {count} steg.",
+  "first_step": "Först: {step}.",
+  "next_step": [
+   "Bra jobbat. Nästa: {step}.",
+   "Snyggt. Nu: {step}.",
+   "Toppen. Sedan: {step}."
+  ],
+  "last_step": [
+   "Sista steget: {step}.",
+   "Och till sist: {step}."
+  ],
+  "skipped": "Det hoppar vi över. Nästa: {step}.",
+  "back": "Tillbaka till: {step}.",
+  "again": "Nu: {step}.",
+  "resumed": "Vi fortsätter. Nu: {step}.",
+  "step_minutes": "Du har {minutes} minuter.",
+  "all_done": [
+   "Allt är klart. Bra jobbat!",
+   "Nu är alla steg klara. Snyggt!"
+  ],
+  "all_done_person": [
+   "Allt är klart, {person}. Bra jobbat!",
+   "Nu är alla steg klara, {person}. Snyggt!"
+  ],
+  "time_up": "Tiden för {step} är slut. Säg klar när du är redo.",
+  "minute_left": "En minut kvar.",
+  "paused": "Planen har paus. Säg fortsätt när du är redo.",
+  "steps_left": "Det är {count} steg kvar.",
+  "one_left": "Det här är sista steget.",
+  "time_left": "Det är {time} kvar av det här steget.",
+  "stopped": "Okej, planen är stoppad.",
+  "which_person": "Vems är {plan}? {persons}?",
+  "no_plans": "Det finns inga planer än. Du kan göra en i kontrollpanelen, eller säga till exempel: lägg till tandborstning i morgonrutinen.",
+  "unknown_plan": "Jag känner inte till någon plan som heter {plan}.",
+  "empty_plan": "{plan} har inga steg än.",
+  "plan_steps": "{plan} har {count} steg: {steps}.",
+  "plans_list": "Planerna är: {plans}.",
+  "not_understood": "Det förstod jag inte riktigt. Säg till exempel: lägg till tandborstning i morgonrutinen.",
+  "added": "{step} är tillagt i {plan}.",
+  "created": "Jag har gjort en ny plan, {plan}, med {step}.",
+  "not_in_plan": "{step} finns inte i {plan}.",
+  "removed": "{step} är borttaget ur {plan}.",
+  "how_long": "Om hur många minuter?",
+  "warn_set": "Okej. Om {minutes} minuter är det dags att {what}. Jag säger till.",
+  "warn_set_plain": "Okej, jag säger till om {minutes} minuter.",
+  "warn_minute": "En minut till, sedan är det dags att {what}.",
+  "warn_minute_plain": "En minut till.",
+  "warn_now": "Nu är det dags att {what}.",
+  "warn_now_plain": "Nu är tiden slut.",
+  "warn_stopped": "Okej, nedräkningen är stoppad.",
+  "break_start": "Okej, en paus på {minutes} minuter. Jag säger till när den är slut.",
+  "break_over": "Pausen är slut.",
+  "break_over_plan": "Pausen är slut. Säg fortsätt när du är redo för {step}.",
+  "feelings_ask": "Hur mår du? Glad, ledsen, arg, rädd, trött eller lugn?",
+  "feelings_unsure": "Det är också okej att inte veta. Du kan alltid berätta det för en vuxen du känner dig trygg med."
+ },
+ "screen": {
+  "left": "{time} kvar",
+  "time_up": "Tiden är slut",
+  "all_done": "Allt är klart!",
+  "paused": "Paus",
+  "break": "Paus",
+  "feelings": "Hur mår du?",
+  "warning_strip": "Om {time}: {what}",
+  "warning_strip_plain": "{time} kvar"
+ },
+ "examples": [
+  {
+   "name": "morgonrutinen",
+   "steps": [
+    "Stig upp",
+    "Kissa och tvätta händerna",
+    "Klä på dig 5",
+    "Ät frukost 15",
+    "Borsta tänderna 2",
+    "Packa väskan",
+    "Skor och jacka på"
+   ]
+  },
+  {
+   "name": "läggdags",
+   "steps": [
+    "Ta på pyjamas",
+    "Borsta tänderna 2",
+    "Kissa",
+    "Godnattsaga 10",
+    "God natt"
+   ]
+  }
+ ],
+ "pictures": {
+  "toothbrush": [
+   "tand",
+   "tänder",
+   "tandborst"
+  ],
+  "toilet": [
+   "toalett",
+   "kissa",
+   "kiss"
+  ],
+  "soap": [
+   "tvätta händerna",
+   "händer",
+   "tvätta"
+  ],
+  "shower": [
+   "dusch",
+   "bad"
+  ],
+  "t-shirt": [
+   "klä",
+   "kläder",
+   "pyjamas"
+  ],
+  "jeans": [
+   "byxor"
+  ],
+  "socks": [
+   "strumpor"
+  ],
+  "running shoe": [
+   "skor",
+   "sko"
+  ],
+  "coat": [
+   "jacka",
+   "ytterkläder",
+   "overall"
+  ],
+  "bowl with spoon": [
+   "frukost",
+   "gröt",
+   "flingor"
+  ],
+  "fork and knife with plate": [
+   "middag",
+   "lunch",
+   "kvällsmat",
+   "ät",
+   "mat"
+  ],
+  "green apple": [
+   "frukt",
+   "äpple"
+  ],
+  "glass of milk": [
+   "mjölk",
+   "drick",
+   "vatten"
+  ],
+  "backpack": [
+   "väska",
+   "skolväska",
+   "ryggsäck"
+  ],
+  "school": [
+   "skola"
+  ],
+  "bus": [
+   "buss"
+  ],
+  "books": [
+   "läxa",
+   "läxor"
+  ],
+  "open book": [
+   "godnattsaga",
+   "saga",
+   "läs",
+   "bok"
+  ],
+  "crescent moon": [
+   "god natt",
+   "godnatt",
+   "sov"
+  ],
+  "bed": [
+   "säng",
+   "lägg dig"
+  ],
+  "sun": [
+   "stig upp",
+   "god morgon",
+   "vakna"
+  ],
+  "teddy bear": [
+   "nalle",
+   "gosa"
+  ],
+  "video game": [
+   "spel",
+   "dator",
+   "ipad",
+   "surfplatta",
+   "skärm"
+  ],
+  "television": [
+   "tv"
+  ],
+  "broom": [
+   "städa",
+   "plocka undan"
+  ],
+  "soccer ball": [
+   "fotboll",
+   "träning"
+  ],
+  "person walking": [
+   "promenad",
+   "gå ut"
+  ],
+  "dog": [
+   "hund"
+  ],
+  "artist palette": [
+   "rita",
+   "måla"
+  ],
+  "musical note": [
+   "musik",
+   "öva"
+  ]
+ },
+ "feelings": {
+  "happy": {
+   "name": "Glad",
+   "words": [
+    "glad",
+    "på bra humör",
+    "toppen"
+   ],
+   "reply": [
+    "Du är glad. Vad härligt.",
+    "Du är glad. Så skönt att höra."
+   ]
+  },
+  "sad": {
+   "name": "Ledsen",
+   "words": [
+    "ledsen",
+    "sorgsen",
+    "gråt",
+    "dåligt",
+    "inte bra"
+   ],
+   "reply": "Du är ledsen. Det är okej att vara ledsen. Berätta gärna för en vuxen du känner dig trygg med."
+  },
+  "angry": {
+   "name": "Arg",
+   "words": [
+    "arg",
+    "sur",
+    "irriterad"
+   ],
+   "reply": "Du är arg. Det är okej att bli arg. Försök andas långsamt ner i magen några gånger."
+  },
+  "scared": {
+   "name": "Rädd",
+   "words": [
+    "rädd",
+    "nervös",
+    "orolig"
+   ],
+   "reply": "Du är rädd. Det är okej. Berätta för en vuxen du känner dig trygg med, så att du inte är ensam med det."
+  },
+  "tired": {
+   "name": "Trött",
+   "words": [
+    "trött",
+    "sömnig",
+    "slut"
+   ],
+   "reply": "Du är trött. Kanske behöver du en paus eller vila lite."
+  },
+  "calm": {
+   "name": "Lugn",
+   "words": [
+    "lugn",
+    "avslappnad",
+    "okej",
+    "bra"
+   ],
+   "reply": "Du är lugn. Härligt."
+  }
+ },
+ "numbers": {
+  "en": 1,
+  "ett": 1,
+  "två": 2,
+  "tre": 3,
+  "fyra": 4,
+  "fem": 5,
+  "sex": 6,
+  "sju": 7,
+  "åtta": 8,
+  "nio": 9,
+  "tio": 10,
+  "elva": 11,
+  "tolv": 12,
+  "tretton": 13,
+  "fjorton": 14,
+  "femton": 15,
+  "sexton": 16,
+  "sjutton": 17,
+  "arton": 18,
+  "nitton": 19,
+  "tjugo": 20,
+  "tjugofem": 25,
+  "trettio": 30,
+  "fyrtio": 40,
+  "fyrtiofem": 45,
+  "femtio": 50,
+  "sextio": 60,
+  "en kvart": 15,
+  "en halvtimme": 30,
+  "en timme": 60,
+  "två timmar": 120
+ },
+ "days": {
+  "all": "varje dag",
+  "weekdays": "på vardagar",
+  "weekend": "på helgen"
+ },
+ "panel": {
+  "by_voice": "startas med rösten eller härifrån"
+ },
+ "and": "och",
+ "of": "{plan} för {person}",
+ "everyone": "alla"
+}

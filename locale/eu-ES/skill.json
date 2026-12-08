@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-day-plan.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-day-plan",
+  "package_name": "ovos-skill-day-plan",
+  "pip_spec": "ovos-skill-day-plan",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Eguneko plana",
+  "description": "Eguneko errutinak pantailan, urratsez urrats: goiza, eskolaren ondoren, lo egiteko ordua. Irudiak eta hitzak, «prest» urrats bakoitzean, abisu bat atzera-kontaketarekin aldaketa baten aurretik, atsedenaldiak eta emozioak hitzetan jartzeko laguntza. Familia guztientzat: ez da ezer gordetzen nork erabiltzen duen edo zergatik.",
+  "examples": [
+    "hasi goizeko errutina",
+    "prest",
+    "zer egin behar dut orain",
+    "gehitu hortzak garbitzea lo egiteko ordua planari",
+    "bost minutu barru jokoa itzali behar dugu",
+    "atsedenaldi bat behar dut",
+    "nola sentitzen naizen esan nahi dut",
+    "zer plan ditugu"
+  ],
+  "tags": [
+    "emkay",
+    "eguneko-plana",
+    "errutinak",
+    "haurrak",
+    "egitura",
+    "bisuala"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-day-plan/main/icon.png"
+}

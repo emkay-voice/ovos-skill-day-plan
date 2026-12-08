@@ -1,0 +1,359 @@
+{
+ "say": {
+  "starting": [
+   "Vamos allá: {plan}. Hay {count} pasos.",
+   "Ahora toca: {plan}. {count} pasos."
+  ],
+  "starting_person": [
+   "Vamos allá, {person}: {plan}. Hay {count} pasos.",
+   "Ahora toca, {person}: {plan}. {count} pasos."
+  ],
+  "time_for": "Es la hora: {plan}. Hay {count} pasos.",
+  "time_for_person": "{person}, es la hora: {plan}. Hay {count} pasos.",
+  "first_step": "Primero: {step}.",
+  "next_step": [
+   "Muy bien. Siguiente: {step}.",
+   "Genial. Ahora: {step}.",
+   "Estupendo. Después: {step}."
+  ],
+  "last_step": [
+   "Último paso: {step}.",
+   "Y por último: {step}."
+  ],
+  "skipped": "Nos lo saltamos. Siguiente: {step}.",
+  "back": "Volvemos a: {step}.",
+  "again": "Ahora: {step}.",
+  "resumed": "Seguimos. Ahora: {step}.",
+  "step_minutes": "Tienes {minutes} minutos.",
+  "all_done": [
+   "Todo hecho. ¡Muy bien!",
+   "Ya están todos los pasos. ¡Genial!"
+  ],
+  "all_done_person": [
+   "Todo hecho, {person}. ¡Muy bien!",
+   "Ya están todos los pasos, {person}. ¡Genial!"
+  ],
+  "time_up": "Se acabó el tiempo de este paso: {step}. Di listo cuando estés preparado.",
+  "minute_left": "Queda un minuto.",
+  "paused": "El plan está en pausa. Di sigue cuando estés preparado.",
+  "steps_left": "Quedan {count} pasos.",
+  "one_left": "Este es el último paso.",
+  "time_left": "Quedan {time} de este paso.",
+  "stopped": "Vale, el plan está parado.",
+  "which_person": "¿Para quién es este plan: {plan}? ¿{persons}?",
+  "no_plans": "Todavía no hay planes. Puedes crear uno en el panel de control, o decir por ejemplo: añade lavarse los dientes a la rutina de la mañana.",
+  "unknown_plan": "No conozco ningún plan con este nombre: {plan}.",
+  "empty_plan": "Este plan todavía no tiene pasos: {plan}.",
+  "plan_steps": "{plan} tiene {count} pasos: {steps}.",
+  "plans_list": "Los planes son: {plans}.",
+  "not_understood": "No lo he entendido bien. Di por ejemplo: añade lavarse los dientes a la rutina de la mañana.",
+  "added": "Añadido a este plan, {plan}: {step}.",
+  "created": "He creado un plan nuevo, {plan}, con el paso: {step}.",
+  "not_in_plan": "Esto no está en este plan, {plan}: {step}.",
+  "removed": "Quitado de este plan, {plan}: {step}.",
+  "how_long": "¿Dentro de cuántos minutos?",
+  "warn_set": "Vale. Dentro de {minutes} minutos tocará: {what}. Te aviso.",
+  "warn_set_plain": "Vale, te aviso dentro de {minutes} minutos.",
+  "warn_minute": "Un minuto más y tocará: {what}.",
+  "warn_minute_plain": "Un minuto más.",
+  "warn_now": "Ahora toca: {what}.",
+  "warn_now_plain": "Se acabó el tiempo.",
+  "warn_stopped": "Vale, la cuenta atrás está parada.",
+  "break_start": "Vale, una pausa de {minutes} minutos. Te aviso cuando termine.",
+  "break_over": "La pausa ha terminado.",
+  "break_over_plan": "La pausa ha terminado. Di sigue cuando estés preparado para: {step}.",
+  "feelings_ask": "¿Cómo te sientes? ¿Contento, triste, enfadado, asustado, cansado o tranquilo?",
+  "feelings_unsure": "También está bien no saberlo. Siempre puedes contárselo a un adulto con quien te sientas seguro."
+ },
+ "screen": {
+  "left": "quedan {time}",
+  "time_up": "Se acabó el tiempo",
+  "all_done": "¡Todo hecho!",
+  "paused": "Pausa",
+  "break": "Pausa",
+  "feelings": "¿Cómo te sientes?",
+  "warning_strip": "Dentro de {time}: {what}",
+  "warning_strip_plain": "quedan {time}"
+ },
+ "examples": [
+  {
+   "name": "la rutina de la mañana",
+   "steps": [
+    "Levantarse",
+    "Baño y lavarse las manos",
+    "Vestirse 5",
+    "Desayunar 15",
+    "Lavarse los dientes 2",
+    "Preparar la mochila",
+    "Zapatos y abrigo"
+   ]
+  },
+  {
+   "name": "la hora de dormir",
+   "steps": [
+    "Ponerse el pijama",
+    "Lavarse los dientes 2",
+    "Baño",
+    "Cuento 10",
+    "Buenas noches"
+   ]
+  }
+ ],
+ "pictures": {
+  "toothbrush": [
+   "diente",
+   "dientes",
+   "cepill"
+  ],
+  "toilet": [
+   "baño",
+   "pis",
+   "váter",
+   "inodoro"
+  ],
+  "soap": [
+   "lavarse las manos",
+   "manos"
+  ],
+  "shower": [
+   "ducha",
+   "bañera"
+  ],
+  "t-shirt": [
+   "vest",
+   "ropa",
+   "pijama"
+  ],
+  "jeans": [
+   "pantalón",
+   "pantalones"
+  ],
+  "socks": [
+   "calcetines"
+  ],
+  "running shoe": [
+   "zapato",
+   "zapatillas"
+  ],
+  "coat": [
+   "abrigo",
+   "chaqueta",
+   "cazadora"
+  ],
+  "bowl with spoon": [
+   "desayun",
+   "cereales"
+  ],
+  "fork and knife with plate": [
+   "cena",
+   "comida",
+   "comer",
+   "come"
+  ],
+  "green apple": [
+   "fruta",
+   "manzana"
+  ],
+  "glass of milk": [
+   "leche",
+   "beber",
+   "bebe",
+   "agua"
+  ],
+  "backpack": [
+   "mochila",
+   "bolsa"
+  ],
+  "school": [
+   "colegio",
+   "escuela",
+   "cole"
+  ],
+  "bus": [
+   "autobús",
+   "bus"
+  ],
+  "books": [
+   "deberes",
+   "tarea"
+  ],
+  "open book": [
+   "cuento",
+   "leer",
+   "lee",
+   "libro"
+  ],
+  "crescent moon": [
+   "buenas noches",
+   "dormir",
+   "duerme"
+  ],
+  "bed": [
+   "cama",
+   "acostarse",
+   "acuéstate"
+  ],
+  "sun": [
+   "levantarse",
+   "levántate",
+   "buenos días",
+   "despierta"
+  ],
+  "teddy bear": [
+   "peluche",
+   "osito"
+  ],
+  "video game": [
+   "juego",
+   "videojuego",
+   "consola",
+   "ordenador",
+   "ipad",
+   "tableta",
+   "pantalla"
+  ],
+  "television": [
+   "tele",
+   "televisión"
+  ],
+  "broom": [
+   "recoger",
+   "ordenar",
+   "recoge"
+  ],
+  "soccer ball": [
+   "fútbol",
+   "entrenamiento"
+  ],
+  "person walking": [
+   "paseo",
+   "pasear"
+  ],
+  "dog": [
+   "perro"
+  ],
+  "artist palette": [
+   "dibuj",
+   "pintar",
+   "pinta"
+  ],
+  "musical note": [
+   "música",
+   "practicar"
+  ]
+ },
+ "feelings": {
+  "happy": {
+   "name": "Contento",
+   "words": [
+    "contento",
+    "contenta",
+    "feliz",
+    "alegre",
+    "genial"
+   ],
+   "reply": [
+    "Estás contento. Qué bien.",
+    "Estás contento. Me alegra oírlo."
+   ]
+  },
+  "sad": {
+   "name": "Triste",
+   "words": [
+    "triste",
+    "llorar",
+    "lloro",
+    "mal"
+   ],
+   "reply": "Estás triste. Está bien estar triste. Puedes contárselo a un adulto con quien te sientas seguro."
+  },
+  "angry": {
+   "name": "Enfadado",
+   "words": [
+    "enfadado",
+    "enfadada",
+    "enojado",
+    "furioso",
+    "molesto"
+   ],
+   "reply": "Estás enfadado. Está bien enfadarse. Intenta respirar despacio hasta la tripa unas cuantas veces."
+  },
+  "scared": {
+   "name": "Asustado",
+   "words": [
+    "asustado",
+    "asustada",
+    "miedo",
+    "nervioso",
+    "preocupado"
+   ],
+   "reply": "Tienes miedo. Está bien. Cuéntaselo a un adulto con quien te sientas seguro, para no estar solo con ello."
+  },
+  "tired": {
+   "name": "Cansado",
+   "words": [
+    "cansado",
+    "cansada",
+    "sueño",
+    "agotado"
+   ],
+   "reply": "Estás cansado. Quizá necesitas una pausa, o descansar un poco."
+  },
+  "calm": {
+   "name": "Tranquilo",
+   "words": [
+    "tranquilo",
+    "tranquila",
+    "relajado",
+    "bien"
+   ],
+   "reply": "Estás tranquilo. Qué bien."
+  }
+ },
+ "numbers": {
+  "uno": 1,
+  "un": 1,
+  "una": 1,
+  "dos": 2,
+  "tres": 3,
+  "cuatro": 4,
+  "cinco": 5,
+  "seis": 6,
+  "siete": 7,
+  "ocho": 8,
+  "nueve": 9,
+  "diez": 10,
+  "once": 11,
+  "doce": 12,
+  "trece": 13,
+  "catorce": 14,
+  "quince": 15,
+  "dieciséis": 16,
+  "diecisiete": 17,
+  "dieciocho": 18,
+  "diecinueve": 19,
+  "veinte": 20,
+  "veinticinco": 25,
+  "treinta": 30,
+  "cuarenta": 40,
+  "cuarenta y cinco": 45,
+  "cincuenta": 50,
+  "sesenta": 60,
+  "un cuarto de hora": 15,
+  "cuarto de hora": 15,
+  "media hora": 30,
+  "una hora": 60,
+  "dos horas": 120
+ },
+ "days": {
+  "all": "todos los días",
+  "weekdays": "entre semana",
+  "weekend": "el fin de semana"
+ },
+ "panel": {
+  "by_voice": "se empieza con la voz o desde aquí"
+ },
+ "and": "y",
+ "of": "{plan} de {person}",
+ "everyone": "todos"
+}

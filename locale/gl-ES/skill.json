@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-day-plan.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-day-plan",
+  "package_name": "ovos-skill-day-plan",
+  "pip_spec": "ovos-skill-day-plan",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Plan do día",
+  "description": "As rutinas do día na pantalla, paso a paso: a mañá, despois da escola, a hora de durmir. Imaxes e palabras, «listo» en cada paso, un aviso con conta atrás antes dun cambio, pausas e axuda para poñer palabras ás emocións. Para todas as familias: non se garda nada sobre quen o usa nin por que.",
+  "examples": [
+    "comeza a rutina da mañá",
+    "listo",
+    "que teño que facer agora",
+    "engade lavar os dentes á hora de durmir",
+    "dentro de cinco minutos temos que apagar o xogo",
+    "necesito unha pausa",
+    "quero dicir como me sinto",
+    "que plans temos"
+  ],
+  "tags": [
+    "emkay",
+    "plan-do-dia",
+    "rutinas",
+    "nenos",
+    "estrutura",
+    "visual"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-day-plan/main/icon.png"
+}

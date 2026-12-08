@@ -1,0 +1,339 @@
+{
+ "say": {
+  "starting": [
+   "Daar gaan we: {plan}. Er zijn {count} stappen.",
+   "Nu komt: {plan}. {count} stappen."
+  ],
+  "starting_person": [
+   "Daar gaan we, {person}: {plan}. Er zijn {count} stappen.",
+   "Nu komt, {person}: {plan}. {count} stappen."
+  ],
+  "time_for": "Het is tijd voor: {plan}. Er zijn {count} stappen.",
+  "time_for_person": "{person}, het is tijd voor: {plan}. Er zijn {count} stappen.",
+  "first_step": "Eerst: {step}.",
+  "next_step": [
+   "Goed gedaan. Volgende: {step}.",
+   "Mooi. Nu: {step}.",
+   "Super. Dan: {step}."
+  ],
+  "last_step": [
+   "Laatste stap: {step}.",
+   "En als laatste: {step}."
+  ],
+  "skipped": "Die slaan we over. Volgende: {step}.",
+  "back": "Terug naar: {step}.",
+  "again": "Nu: {step}.",
+  "resumed": "We gaan verder. Nu: {step}.",
+  "step_minutes": "Je hebt {minutes} minuten.",
+  "all_done": [
+   "Alles klaar. Goed gedaan!",
+   "Alle stappen zijn klaar. Mooi!"
+  ],
+  "all_done_person": [
+   "Alles klaar, {person}. Goed gedaan!",
+   "Alle stappen zijn klaar, {person}. Mooi!"
+  ],
+  "time_up": "De tijd voor deze stap is om: {step}. Zeg klaar als je zover bent.",
+  "minute_left": "Nog één minuut.",
+  "paused": "Het plan heeft pauze. Zeg verder als je zover bent.",
+  "steps_left": "Er zijn nog {count} stappen.",
+  "one_left": "Dit is de laatste stap.",
+  "time_left": "Er is nog {time} over van deze stap.",
+  "stopped": "Oké, het plan is gestopt.",
+  "which_person": "Voor wie is {plan}? {persons}?",
+  "no_plans": "Er zijn nog geen plannen. Je kunt er een maken in het configuratiescherm, of bijvoorbeeld zeggen: voeg tandenpoetsen toe aan de ochtendroutine.",
+  "unknown_plan": "Ik ken geen plan met deze naam: {plan}.",
+  "empty_plan": "Dit plan heeft nog geen stappen: {plan}.",
+  "plan_steps": "{plan} heeft {count} stappen: {steps}.",
+  "plans_list": "De plannen zijn: {plans}.",
+  "not_understood": "Dat begreep ik niet helemaal. Zeg bijvoorbeeld: voeg tandenpoetsen toe aan de ochtendroutine.",
+  "added": "Toegevoegd aan {plan}: {step}.",
+  "created": "Ik heb een nieuw plan gemaakt, {plan}, met de stap: {step}.",
+  "not_in_plan": "Dit staat niet in {plan}: {step}.",
+  "removed": "Uit {plan} gehaald: {step}.",
+  "how_long": "Over hoeveel minuten?",
+  "warn_set": "Oké. Over {minutes} minuten is het tijd om te {what}. Ik zeg het je.",
+  "warn_set_plain": "Oké, ik zeg het je over {minutes} minuten.",
+  "warn_minute": "Nog één minuut, dan is het tijd om te {what}.",
+  "warn_minute_plain": "Nog één minuut.",
+  "warn_now": "Nu is het tijd om te {what}.",
+  "warn_now_plain": "De tijd is om.",
+  "warn_stopped": "Oké, het aftellen is gestopt.",
+  "break_start": "Oké, een pauze van {minutes} minuten. Ik zeg het als hij voorbij is.",
+  "break_over": "De pauze is voorbij.",
+  "break_over_plan": "De pauze is voorbij. Zeg verder als je klaar bent voor: {step}.",
+  "feelings_ask": "Hoe voel je je? Blij, verdrietig, boos, bang, moe of rustig?",
+  "feelings_unsure": "Het is ook oké om het niet te weten. Je kunt het altijd vertellen aan een volwassene bij wie je je veilig voelt."
+ },
+ "screen": {
+  "left": "nog {time}",
+  "time_up": "De tijd is om",
+  "all_done": "Alles klaar!",
+  "paused": "Pauze",
+  "break": "Pauze",
+  "feelings": "Hoe voel je je?",
+  "warning_strip": "Over {time}: {what}",
+  "warning_strip_plain": "nog {time}"
+ },
+ "examples": [
+  {
+   "name": "ochtendroutine",
+   "steps": [
+    "Opstaan",
+    "Plassen en handen wassen",
+    "Aankleden 5",
+    "Ontbijten 15",
+    "Tanden poetsen 2",
+    "Tas inpakken",
+    "Schoenen en jas aan"
+   ]
+  },
+  {
+   "name": "bedtijd",
+   "steps": [
+    "Pyjama aan",
+    "Tanden poetsen 2",
+    "Plassen",
+    "Verhaaltje voor het slapengaan 10",
+    "Welterusten"
+   ]
+  }
+ ],
+ "pictures": {
+  "toothbrush": [
+   "tand",
+   "tanden",
+   "tandenpoets"
+  ],
+  "toilet": [
+   "wc",
+   "toilet",
+   "plas"
+  ],
+  "soap": [
+   "handen wassen",
+   "handen",
+   "wassen"
+  ],
+  "shower": [
+   "douche",
+   "bad"
+  ],
+  "t-shirt": [
+   "aankled",
+   "kleren",
+   "kleding",
+   "pyjama"
+  ],
+  "jeans": [
+   "broek"
+  ],
+  "socks": [
+   "sokken"
+  ],
+  "running shoe": [
+   "schoen"
+  ],
+  "coat": [
+   "jas"
+  ],
+  "bowl with spoon": [
+   "ontbijt",
+   "pap",
+   "cornflakes"
+  ],
+  "fork and knife with plate": [
+   "avondeten",
+   "lunch",
+   "middageten",
+   "eten",
+   "eet"
+  ],
+  "green apple": [
+   "fruit",
+   "appel"
+  ],
+  "glass of milk": [
+   "melk",
+   "drink",
+   "water"
+  ],
+  "backpack": [
+   "tas",
+   "schooltas",
+   "rugzak"
+  ],
+  "school": [
+   "school"
+  ],
+  "bus": [
+   "bus"
+  ],
+  "books": [
+   "huiswerk"
+  ],
+  "open book": [
+   "verhaal",
+   "voorlez",
+   "lees",
+   "lezen",
+   "boek"
+  ],
+  "crescent moon": [
+   "welterusten",
+   "slaap",
+   "slapen"
+  ],
+  "bed": [
+   "bed",
+   "ga liggen"
+  ],
+  "sun": [
+   "opstaan",
+   "goedemorgen",
+   "wakker"
+  ],
+  "teddy bear": [
+   "knuffel"
+  ],
+  "video game": [
+   "spel",
+   "game",
+   "computer",
+   "ipad",
+   "tablet",
+   "scherm"
+  ],
+  "television": [
+   "tv",
+   "televisie"
+  ],
+  "broom": [
+   "opruim"
+  ],
+  "soccer ball": [
+   "voetbal",
+   "training"
+  ],
+  "person walking": [
+   "wandel"
+  ],
+  "dog": [
+   "hond"
+  ],
+  "artist palette": [
+   "teken",
+   "schilder"
+  ],
+  "musical note": [
+   "muziek",
+   "oefen"
+  ]
+ },
+ "feelings": {
+  "happy": {
+   "name": "Blij",
+   "words": [
+    "blij",
+    "vrolijk",
+    "gelukkig",
+    "super"
+   ],
+   "reply": [
+    "Je bent blij. Wat fijn.",
+    "Je bent blij. Fijn om te horen."
+   ]
+  },
+  "sad": {
+   "name": "Verdrietig",
+   "words": [
+    "verdrietig",
+    "huil",
+    "niet goed",
+    "slecht"
+   ],
+   "reply": "Je bent verdrietig. Het is oké om verdrietig te zijn. Vertel het gerust aan een volwassene bij wie je je veilig voelt."
+  },
+  "angry": {
+   "name": "Boos",
+   "words": [
+    "boos",
+    "kwaad",
+    "geïrriteerd"
+   ],
+   "reply": "Je bent boos. Het is oké om boos te worden. Probeer een paar keer langzaam in je buik te ademen."
+  },
+  "scared": {
+   "name": "Bang",
+   "words": [
+    "bang",
+    "zenuwachtig",
+    "ongerust"
+   ],
+   "reply": "Je bent bang. Dat is oké. Vertel het aan een volwassene bij wie je je veilig voelt, zodat je er niet alleen mee bent."
+  },
+  "tired": {
+   "name": "Moe",
+   "words": [
+    "moe",
+    "slaperig",
+    "uitgeput"
+   ],
+   "reply": "Je bent moe. Misschien heb je een pauze nodig, of even rust."
+  },
+  "calm": {
+   "name": "Rustig",
+   "words": [
+    "rustig",
+    "ontspannen",
+    "oké",
+    "prima"
+   ],
+   "reply": "Je bent rustig. Fijn."
+  }
+ },
+ "numbers": {
+  "een": 1,
+  "één": 1,
+  "twee": 2,
+  "drie": 3,
+  "vier": 4,
+  "vijf": 5,
+  "zes": 6,
+  "zeven": 7,
+  "acht": 8,
+  "negen": 9,
+  "tien": 10,
+  "elf": 11,
+  "twaalf": 12,
+  "dertien": 13,
+  "veertien": 14,
+  "vijftien": 15,
+  "zestien": 16,
+  "zeventien": 17,
+  "achttien": 18,
+  "negentien": 19,
+  "twintig": 20,
+  "vijfentwintig": 25,
+  "dertig": 30,
+  "veertig": 40,
+  "vijfenveertig": 45,
+  "vijftig": 50,
+  "zestig": 60,
+  "een kwartier": 15,
+  "een half uur": 30,
+  "een uur": 60,
+  "twee uur": 120
+ },
+ "days": {
+  "all": "elke dag",
+  "weekdays": "op werkdagen",
+  "weekend": "in het weekend"
+ },
+ "panel": {
+  "by_voice": "gestart met de stem of van hier"
+ },
+ "and": "en",
+ "of": "{plan} voor {person}",
+ "everyone": "iedereen"
+}

@@ -1,0 +1,334 @@
+{
+ "say": {
+  "starting": [
+   "Goazen: {plan}. {count} urrats daude.",
+   "Orain hau: {plan}. {count} urrats."
+  ],
+  "starting_person": [
+   "Goazen, {person}: {plan}. {count} urrats daude.",
+   "Orain hau, {person}: {plan}. {count} urrats."
+  ],
+  "time_for": "Ordua da: {plan}. {count} urrats daude.",
+  "time_for_person": "{person}, ordua da: {plan}. {count} urrats daude.",
+  "first_step": "Lehenik: {step}.",
+  "next_step": [
+   "Oso ondo. Hurrengoa: {step}.",
+   "Primeran. Orain: {step}.",
+   "Bikain. Gero: {step}."
+  ],
+  "last_step": [
+   "Azken urratsa: {step}.",
+   "Eta bukatzeko: {step}."
+  ],
+  "skipped": "Hau saltatuko dugu. Hurrengoa: {step}.",
+  "back": "Atzera, hona: {step}.",
+  "again": "Orain: {step}.",
+  "resumed": "Jarraituko dugu. Orain: {step}.",
+  "step_minutes": "{minutes} minutu dituzu.",
+  "all_done": [
+   "Dena eginda. Oso ondo!",
+   "Urrats guztiak eginda daude. Primeran!"
+  ],
+  "all_done_person": [
+   "Dena eginda, {person}. Oso ondo!",
+   "Urrats guztiak eginda daude, {person}. Primeran!"
+  ],
+  "time_up": "Urrats honen denbora amaitu da: {step}. Esan prest, prest zaudenean.",
+  "minute_left": "Minutu bat falta da.",
+  "paused": "Plana geldirik dago. Esan jarraitu, prest zaudenean.",
+  "steps_left": "{count} urrats falta dira.",
+  "one_left": "Hau da azken urratsa.",
+  "time_left": "Urrats honetatik {time} falta da.",
+  "stopped": "Ados, plana gelditu da.",
+  "which_person": "Norentzat da plan hau: {plan}? {persons}?",
+  "no_plans": "Oraindik ez dago planik. Kontrol-panelean sor dezakezu bat, edo esan, adibidez: gehitu hortzak garbitzea goizeko errutinari.",
+  "unknown_plan": "Ez dut izen hau duen planik ezagutzen: {plan}.",
+  "empty_plan": "Plan honek ez du urratsik oraindik: {plan}.",
+  "plan_steps": "Plana: {plan}. {count} urrats: {steps}.",
+  "plans_list": "Planak hauek dira: {plans}.",
+  "not_understood": "Ez dut ondo ulertu. Esan, adibidez: gehitu hortzak garbitzea goizeko errutinari.",
+  "added": "Plan honi gehituta, {plan}: {step}.",
+  "created": "Plan berri bat sortu dut, {plan}, urrats honekin: {step}.",
+  "not_in_plan": "Hau ez dago plan honetan, {plan}: {step}.",
+  "removed": "Plan honetatik kenduta, {plan}: {step}.",
+  "how_long": "Zenbat minutu barru?",
+  "warn_set": "Ados. {minutes} minutu barru ordua izango da: {what}. Abisatuko dizut.",
+  "warn_set_plain": "Ados, {minutes} minutu barru abisatuko dizut.",
+  "warn_minute": "Minutu bat gehiago, eta ordua izango da: {what}.",
+  "warn_minute_plain": "Minutu bat gehiago.",
+  "warn_now": "Orain da ordua: {what}.",
+  "warn_now_plain": "Denbora amaitu da.",
+  "warn_stopped": "Ados, atzera-kontaketa gelditu da.",
+  "break_start": "Ados, {minutes} minutuko atsedenaldia. Amaitzen denean abisatuko dizut.",
+  "break_over": "Atsedenaldia amaitu da.",
+  "break_over_plan": "Atsedenaldia amaitu da. Esan jarraitu, prest zaudenean honetarako: {step}.",
+  "feelings_ask": "Nola sentitzen zara? Pozik, triste, haserre, beldurtuta, nekatuta ala lasai?",
+  "feelings_unsure": "Ez jakitea ere ondo dago. Beti konta diezaiokezu seguru sentitzen zaren heldu bati."
+ },
+ "screen": {
+  "left": "{time} falta",
+  "time_up": "Denbora amaitu da",
+  "all_done": "Dena eginda!",
+  "paused": "Geldirik",
+  "break": "Atsedenaldia",
+  "feelings": "Nola sentitzen zara?",
+  "warning_strip": "{time} barru: {what}",
+  "warning_strip_plain": "{time} falta"
+ },
+ "examples": [
+  {
+   "name": "goizeko errutina",
+   "steps": [
+    "Jaiki",
+    "Komuna eta eskuak garbitu",
+    "Jantzi 5",
+    "Gosaldu 15",
+    "Hortzak garbitu 2",
+    "Motxila prestatu",
+    "Oinetakoak eta berokia"
+   ]
+  },
+  {
+   "name": "lo egiteko ordua",
+   "steps": [
+    "Pijama jantzi",
+    "Hortzak garbitu 2",
+    "Komuna",
+    "Ipuina 10",
+    "Gabon"
+   ]
+  }
+ ],
+ "pictures": {
+  "toothbrush": [
+   "hortz",
+   "hortzak"
+  ],
+  "toilet": [
+   "komun",
+   "pixa"
+  ],
+  "soap": [
+   "eskuak garbitu",
+   "esku"
+  ],
+  "shower": [
+   "dutxa",
+   "bainu"
+  ],
+  "t-shirt": [
+   "jantzi",
+   "arropa",
+   "pijama"
+  ],
+  "jeans": [
+   "praka"
+  ],
+  "socks": [
+   "galtzerdi"
+  ],
+  "running shoe": [
+   "oinetako",
+   "zapata",
+   "zapatila"
+  ],
+  "coat": [
+   "beroki",
+   "jaka"
+  ],
+  "bowl with spoon": [
+   "gosal"
+  ],
+  "fork and knife with plate": [
+   "afari",
+   "bazkari",
+   "jan"
+  ],
+  "green apple": [
+   "fruta",
+   "sagar"
+  ],
+  "glass of milk": [
+   "esne",
+   "edan",
+   "ura"
+  ],
+  "backpack": [
+   "motxila",
+   "poltsa"
+  ],
+  "school": [
+   "eskola",
+   "ikastola"
+  ],
+  "bus": [
+   "autobus"
+  ],
+  "books": [
+   "etxeko lan"
+  ],
+  "open book": [
+   "ipuin",
+   "irakurri",
+   "liburu"
+  ],
+  "crescent moon": [
+   "gabon",
+   "lo egin",
+   "lotara"
+  ],
+  "bed": [
+   "ohe",
+   "etzan"
+  ],
+  "sun": [
+   "jaiki",
+   "egun on",
+   "esnatu"
+  ],
+  "teddy bear": [
+   "pelutxe"
+  ],
+  "video game": [
+   "joko",
+   "bideojoko",
+   "kontsola",
+   "ordenagailu",
+   "ipad",
+   "tablet",
+   "pantaila"
+  ],
+  "television": [
+   "telebista",
+   "tb"
+  ],
+  "broom": [
+   "jaso",
+   "txukundu",
+   "ordenatu"
+  ],
+  "soccer ball": [
+   "futbol",
+   "entrenamendu"
+  ],
+  "person walking": [
+   "paseo",
+   "ibilaldi"
+  ],
+  "dog": [
+   "txakur"
+  ],
+  "artist palette": [
+   "marraztu",
+   "margotu"
+  ],
+  "musical note": [
+   "musika",
+   "praktikatu"
+  ]
+ },
+ "feelings": {
+  "happy": {
+   "name": "Pozik",
+   "words": [
+    "pozik",
+    "alai",
+    "zoriontsu"
+   ],
+   "reply": [
+    "Pozik zaude. Ze ondo.",
+    "Pozik zaude. Pozten naiz entzuteaz."
+   ]
+  },
+  "sad": {
+   "name": "Triste",
+   "words": [
+    "triste",
+    "negar",
+    "gaizki"
+   ],
+   "reply": "Triste zaude. Ondo dago triste egotea. Konta diezaiokezu seguru sentitzen zaren heldu bati."
+  },
+  "angry": {
+   "name": "Haserre",
+   "words": [
+    "haserre",
+    "amorratuta",
+    "sumindu"
+   ],
+   "reply": "Haserre zaude. Ondo dago haserretzea. Saiatu poliki arnasa hartzen sabeleraino, zenbait aldiz."
+  },
+  "scared": {
+   "name": "Beldurtuta",
+   "words": [
+    "beldur",
+    "urduri",
+    "kezkatuta"
+   ],
+   "reply": "Beldur zara. Ondo dago. Kontatu seguru sentitzen zaren heldu bati, horrekin bakarrik egon ez zaitezen."
+  },
+  "tired": {
+   "name": "Nekatuta",
+   "words": [
+    "nekatuta",
+    "neka",
+    "logura",
+    "akituta"
+   ],
+   "reply": "Nekatuta zaude. Agian atsedenaldi bat behar duzu, edo pixka bat atseden hartzea."
+  },
+  "calm": {
+   "name": "Lasai",
+   "words": [
+    "lasai",
+    "ondo"
+   ],
+   "reply": "Lasai zaude. Ze ondo."
+  }
+ },
+ "numbers": {
+  "bat": 1,
+  "bi": 2,
+  "hiru": 3,
+  "lau": 4,
+  "bost": 5,
+  "sei": 6,
+  "zazpi": 7,
+  "zortzi": 8,
+  "bederatzi": 9,
+  "hamar": 10,
+  "hamaika": 11,
+  "hamabi": 12,
+  "hamahiru": 13,
+  "hamalau": 14,
+  "hamabost": 15,
+  "hamasei": 16,
+  "hamazazpi": 17,
+  "hemezortzi": 18,
+  "hemeretzi": 19,
+  "hogei": 20,
+  "hogeita bost": 25,
+  "hogeita hamar": 30,
+  "berrogei": 40,
+  "berrogeita bost": 45,
+  "berrogeita hamar": 50,
+  "hirurogei": 60,
+  "ordu laurden": 15,
+  "ordu laurden bat": 15,
+  "ordu erdi": 30,
+  "ordubete": 60,
+  "ordu bat": 60,
+  "bi ordu": 120
+ },
+ "days": {
+  "all": "egunero",
+  "weekdays": "astegunetan",
+  "weekend": "asteburuan"
+ },
+ "panel": {
+  "by_voice": "ahotsez edo hemendik hasten da"
+ },
+ "and": "eta",
+ "of": "{plan} ({person})",
+ "everyone": "denentzat"
+}

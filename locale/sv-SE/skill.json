@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-day-plan.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-day-plan",
+  "package_name": "ovos-skill-day-plan",
+  "pip_spec": "ovos-skill-day-plan",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dagsplan",
+  "description": "Dagens rutiner på skärmen, ett steg i taget: morgonen, efter skolan, läggdags. Bilder och text, »klar« för varje steg, en varning med nedräkning före ett byte, pauser och hjälp att sätta ord på känslor. För alla familjer – inget sparas om vem som använder den eller varför.",
+  "examples": [
+    "starta morgonrutinen",
+    "klar",
+    "vad ska jag göra nu",
+    "lägg till tandborstning i läggdags",
+    "om fem minuter ska vi stänga av spelet",
+    "jag behöver en paus",
+    "jag vill säga hur jag mår",
+    "vilka planer har vi"
+  ],
+  "tags": [
+    "emkay",
+    "dagsplan",
+    "rutiner",
+    "barn",
+    "struktur",
+    "visuell"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-day-plan/main/icon.png"
+}
