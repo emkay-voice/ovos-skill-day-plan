@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-day-plan"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "The day's routines on the screen, one step at a time: pictures and words, \"done\" for each step, a warning with a countdown before a change, breaks and feelings in words. For every family. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}

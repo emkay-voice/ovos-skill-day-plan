@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#E6B422' width='50' height='50' style='vertical-align:bottom'/> Day Plan
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-day-plan/main/icon.png' card_color='#E6B422' width='50' height='50' style='vertical-align:bottom'/> Day Plan
 
 The day's routines on the screen, one step at a time: the morning, after
 school, bedtime. Each step has a picture and a few words, the assistant says
@@ -10,7 +10,7 @@ needs one, and helps put a feeling into words. Made for
 It is for every family. Pictures, fixed routines and a warning before a change
 help many children, so nothing in it asks or keeps why it is used.
 
-<img src="docs/plan.png" alt="The morning routine on the screen: the steps done are ticked off, the step now is large with a ring counting down, and a warning runs at the foot" width="640">
+<img src="https://raw.githubusercontent.com/emkay-voice/ovos-skill-day-plan/main/docs/plan.png" alt="The morning routine on the screen: the steps done are ticked off, the step now is large with a ring counting down, and a warning runs at the foot" width="640">
 
 [![Build](https://github.com/emkay-voice/ovos-skill-day-plan/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-day-plan/actions/workflows/publish.yml)
 
@@ -66,7 +66,7 @@ Beside a plan it runs as a band at the foot of the screen.
 the break is its aquarium. A plan running waits for the break and goes on when
 you say so.
 
-<img src="docs/warn.png" alt="A warning: a ring counting down around a game controller, with the words turn off the game" width="480">
+<img src="https://raw.githubusercontent.com/emkay-voice/ovos-skill-day-plan/main/docs/warn.png" alt="A warning: a ring counting down around a game controller, with the words turn off the game" width="480">
 
 ## Feelings
 
