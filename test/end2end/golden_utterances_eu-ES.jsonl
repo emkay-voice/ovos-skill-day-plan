@@ -1,0 +1,12 @@
+{"utterance": "gehitu hortzak garbitzea lo egiteko ordua planari", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "atsedenaldi bat behar dut", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "atseden hartu nahi dut", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "atsedenaldirako ordua", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "nola sentitzen naizen esan nahi dut", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "nola sentitzen naizen kontatu nahi dut", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "erakutsi emozioak", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "zer plan ditugu", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "zer errutina ditugu", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "zer eguneko plan daude", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "hasi goizeko errutina", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "bost minutu barru jokoa itzali behar dugu", "lang": "eu-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "warn.intent", "machine_generated": true}

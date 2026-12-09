@@ -1,0 +1,11 @@
+{"utterance": "afegeix rentar-se les dents a l'hora d'anar a dormir", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "necessito una pausa", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "vull fer una pausa", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "hora d'una pausa", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "vull dir com em sento", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "vull explicar com em sento", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "mostra les emocions", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "quins plans tenim", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "quines rutines tenim", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "quins plans del dia hi ha", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "comença la rutina del matí", "lang": "ca-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "start.intent", "machine_generated": true}

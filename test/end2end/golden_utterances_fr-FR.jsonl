@@ -1,0 +1,12 @@
+{"utterance": "ajoute se brosser les dents à l'heure du coucher", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "j'ai besoin d'une pause", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "je veux faire une pause", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "c'est l'heure d'une pause", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "je veux dire comment je me sens", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "je veux raconter comment je me sens", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "montre les émotions", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "quels plans avons nous", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "quelles routines avons nous", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "quels plans de journée y a t il", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "lance la routine du matin", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "dans cinq minutes on doit éteindre le jeu", "lang": "fr-FR", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "warn.intent", "machine_generated": true}

@@ -1,0 +1,12 @@
+{"utterance": "tilføj tandbørstning til sengetid", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "jeg har brug for en pause", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "jeg vil holde pause", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "jeg vil gerne holde en pause", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "jeg vil sige hvordan jeg har det", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "jeg vil fortælle hvordan jeg har det", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "vis følelserne", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "hvilke planer har vi", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "hvilke rutiner har vi", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "hvilke dagsplaner er der", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "start morgenrutinen", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "om fem minutter skal vi slukke spillet", "lang": "da-DK", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "warn.intent", "machine_generated": true}

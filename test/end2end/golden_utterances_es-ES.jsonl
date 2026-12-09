@@ -1,0 +1,12 @@
+{"utterance": "añade lavarse los dientes a la hora de dormir", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "necesito una pausa", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "quiero hacer una pausa", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "hora de una pausa", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "quiero decir cómo me siento", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "quiero contar cómo me siento", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "muestra las emociones", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "qué planes tenemos", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "qué rutinas tenemos", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "qué planes del día hay", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "empieza la rutina de la mañana", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "dentro de cinco minutos tenemos que apagar el juego", "lang": "es-ES", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "warn.intent", "machine_generated": true}

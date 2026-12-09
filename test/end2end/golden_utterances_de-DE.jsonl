@@ -1,0 +1,12 @@
+{"utterance": "füge Zähneputzen zur Schlafenszeit hinzu", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "ich brauche eine pause", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "ich möchte eine pause machen", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "zeit für eine pause", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "ich will sagen wie es mir geht", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "ich möchte erzählen wie es mir geht", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "zeig die gefühle", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "welche pläne haben wir", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "welche routinen haben wir", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "welche tagespläne gibt es", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "starte die Morgenroutine", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "in fünf Minuten müssen wir das Spiel ausmachen", "lang": "de-DE", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "warn.intent", "machine_generated": true}

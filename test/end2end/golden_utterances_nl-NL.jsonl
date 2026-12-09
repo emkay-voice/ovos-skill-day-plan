@@ -1,0 +1,12 @@
+{"utterance": "voeg tandenpoetsen toe aan bedtijd", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "ik heb een pauze nodig", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "ik wil pauze", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "tijd voor een pauze", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "break.intent", "machine_generated": true}
+{"utterance": "ik wil zeggen hoe ik me voel", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "ik wil vertellen hoe ik me voel", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "laat de gevoelens zien", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "feelings.intent", "machine_generated": true}
+{"utterance": "welke plannen hebben we", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "welke routines hebben we", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "welke dagplannen zijn er", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "start de ochtendroutine", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "start.intent", "machine_generated": true}
+{"utterance": "over vijf minuten moeten we het spel uitzetten", "lang": "nl-NL", "skill_id": "ovos-skill-day-plan.emkay-voice", "intent_label": "warn.intent", "machine_generated": true}
