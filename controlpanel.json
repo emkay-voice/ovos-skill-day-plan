@@ -2,8 +2,18 @@
  "controlpanel": 1,
  "id": "day-plan",
  "title": "dayplan.title",
- "group": "everyday",
- "order": 55,
+ "group": "home",
+ "groups": [
+  {
+   "id": "home",
+   "title": {
+    "key": "nav.group.home",
+    "label": "Home"
+   },
+   "order": 9,
+   "level": "everyday"
+  }
+ ],
  "icon": "controlpanel.svg",
  "bus": "ovos.day_plan.",
  "blocks": [
