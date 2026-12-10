@@ -37,5 +37,7 @@
  "dayplan.err.empty": "Een plan heeft een naam en minstens één stap nodig.",
  "dayplan.err.time": "Schrijf de tijd als 07:15.",
  "dayplan.err.gone": "Het plan bestaat niet meer.",
- "dayplan.err.busy": "Er loopt al een ander plan."
+ "dayplan.err.busy": "Er loopt al een ander plan.",
+ "dayplan.s.use_helpers": "Laat andere skills helpen bij een stap",
+ "dayplan.s.use_helpers.hint": "Bijvoorbeeld het poetsmaatje van de tandenleraar bij ‘tanden poetsen’: het telt de twee minuten af met muziek, en het plan gaat daarna vanzelf verder."
 }

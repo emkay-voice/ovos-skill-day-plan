@@ -37,5 +37,7 @@
  "dayplan.err.empty": "Un plan a besoin d'un nom et d'au moins une étape.",
  "dayplan.err.time": "Écris l'heure comme 07:15.",
  "dayplan.err.gone": "Ce plan n'existe plus.",
- "dayplan.err.busy": "Un autre plan est déjà en cours."
+ "dayplan.err.busy": "Un autre plan est déjà en cours.",
+ "dayplan.s.use_helpers": "Laisser d’autres skills aider pour une étape",
+ "dayplan.s.use_helpers.hint": "Par exemple le copain du brossage du professeur des dents pour « se brosser les dents » : il compte les deux minutes en musique, et le plan continue tout seul ensuite."
 }

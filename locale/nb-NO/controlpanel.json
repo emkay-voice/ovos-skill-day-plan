@@ -37,5 +37,7 @@
  "dayplan.err.empty": "En plan trenger et navn og minst ett trinn.",
  "dayplan.err.time": "Skriv tiden som 07:15.",
  "dayplan.err.gone": "Planen finnes ikke lenger.",
- "dayplan.err.busy": "En annen plan kjører allerede."
+ "dayplan.err.busy": "En annen plan kjører allerede.",
+ "dayplan.s.use_helpers": "La andre skills hjelpe med et steg",
+ "dayplan.s.use_helpers.hint": "For eksempel tannlærerens pussekompis ved «puss tennene»: den teller de to minuttene med musikk, og planen går videre av seg selv etterpå."
 }

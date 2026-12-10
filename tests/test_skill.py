@@ -222,3 +222,43 @@ def test_no_screen():
     s.settings["show_pictures"] = False
     s.handle_start(said("start bedtime", plan="bedtime"))
     assert s.pages == [] and s.said[:2] == ["Time for bedtime. There are 5 steps.", "First: Put on pyjamas."]
+
+
+HELPER = {"id": "tooth", "picture": "toothbrush", "start": "ovos.tooth_teacher.brush.start",
+          "stop": "ovos.tooth_teacher.brush.stop", "ended": "ovos.tooth_teacher.brush.ended"}
+
+
+def test_a_helper_takes_a_step_and_the_plan_goes_on(skill):
+    skill.bus.emit(Message("ovos.day_plan.helper.register", HELPER))
+    skill.handle_start(said("start bedtime", plan="bedtime"))
+    skill.converse(Message("x", {"utterances": ["done"]}))            # brush teeth 2
+    starts = [m for m in skill.sent if m["type"] == HELPER["start"]]
+    assert starts and starts[-1]["data"]["source"] == "day_plan"
+    assert skill._helping() and skill._picture() is None                # the brushing buddy's screen
+    skill.bus.emit(Message(HELPER["ended"], {"source": "day_plan", "completed": True}))
+    assert not skill._helping()
+    assert skill.said[-1] == "Well done. Next: Toilet."
+
+
+def test_a_stopped_helper_leaves_the_step(skill):
+    skill.bus.emit(Message("ovos.day_plan.helper.register", HELPER))
+    skill.handle_start(said("start bedtime", plan="bedtime"))
+    skill.converse(Message("x", {"utterances": ["done"]}))
+    skill.bus.emit(Message(HELPER["ended"], {"source": "day_plan", "completed": False}))
+    assert skill._run["i"] == 1 and "Brush teeth" in screen(skill)
+
+
+def test_done_during_a_helper_stops_it(skill):
+    skill.bus.emit(Message("ovos.day_plan.helper.register", HELPER))
+    skill.handle_start(said("start bedtime", plan="bedtime"))
+    skill.converse(Message("x", {"utterances": ["done"]}))
+    skill.converse(Message("x", {"utterances": ["done"]}))
+    assert HELPER["stop"] in types(skill) and skill._run["i"] == 2
+
+
+def test_no_helpers_when_turned_off(skill):
+    skill.settings["use_helpers"] = False
+    skill.bus.emit(Message("ovos.day_plan.helper.register", HELPER))
+    skill.handle_start(said("start bedtime", plan="bedtime"))
+    skill.converse(Message("x", {"utterances": ["done"]}))
+    assert HELPER["start"] not in types(skill)

@@ -37,5 +37,7 @@
  "dayplan.err.empty": "A plan needs a name and at least one step.",
  "dayplan.err.time": "Write the time as 07:15.",
  "dayplan.err.gone": "The plan is no longer there.",
- "dayplan.err.busy": "Another plan is already running."
+ "dayplan.err.busy": "Another plan is already running.",
+ "dayplan.s.use_helpers": "Let other skills help with a step",
+ "dayplan.s.use_helpers.hint": "For example the tooth teacher's brushing buddy for \"brush teeth\": it counts the two minutes with music, and the plan goes on by itself afterwards."
 }

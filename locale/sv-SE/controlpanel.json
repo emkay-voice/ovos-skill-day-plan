@@ -37,5 +37,7 @@
  "dayplan.err.empty": "En plan behöver ett namn och minst ett steg.",
  "dayplan.err.time": "Skriv tiden som 07:15.",
  "dayplan.err.gone": "Planen finns inte längre.",
- "dayplan.err.busy": "En annan plan körs redan."
+ "dayplan.err.busy": "En annan plan körs redan.",
+ "dayplan.s.use_helpers": "Låt andra skills hjälpa till med ett steg",
+ "dayplan.s.use_helpers.hint": "Till exempel tandlärarens borstkompis vid »borsta tänderna«: den räknar de två minuterna med musik, och planen går vidare av sig själv efteråt."
 }

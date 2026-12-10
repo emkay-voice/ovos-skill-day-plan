@@ -86,6 +86,7 @@ one or change one), what runs right now, and under Advanced:
 | `break_minutes` | 5 | How long a break is, when no length is said. |
 | `warn_minute` | on | Say when one minute is left (for steps and warnings of three minutes or more). |
 | `use_hygge` | on | Show the hygge skill's aquarium during a break, when it is installed. |
+| `use_helpers` | on | Let other skills help with a step – the [tooth teacher](https://github.com/emkay-voice/ovos-skill-tooth-teacher)'s brushing buddy for "brush teeth". |
 
 ## Privacy
 
@@ -105,6 +106,25 @@ ovos.day_plan.ended     {"plan", "completed"}
 ovos.day_plan.warning   {"minutes", "what", "state": "set" | "now" | "stopped"}
 ovos.day_plan.break     {"minutes", "state": "started" | "ended"}
 ```
+
+Another skill can help with a kind of step. It registers for one of the
+step pictures (which come from the step's words, in every language), with
+the messages that start and stop it and the one it sends when it is done:
+
+```
+ovos.day_plan.helper.register  {"id", "picture": "toothbrush",
+                                "start": "ovos.tooth_teacher.brush.start",
+                                "stop": "ovos.tooth_teacher.brush.stop",
+                                "ended": "ovos.tooth_teacher.brush.ended"}
+ovos.day_plan.helpers.ping     sent when Day Plan starts: register again
+```
+
+When a plan reaches such a step, Day Plan sends `start` with
+`{"source": "day_plan", "plan", "index"}`, leaves the screen to the helper,
+and goes on by itself when `ended` comes back with `"completed": true` – or
+shows the step again if it was stopped. "Done" or "skip" meanwhile stop the
+helper. The [tooth teacher](https://github.com/emkay-voice/ovos-skill-tooth-teacher)'s
+brushing buddy does this for "brush teeth".
 
 The control panel page uses `ovos.day_plan.plans`, `.start`, `.delete`, `.save`,
 `.status` and `.stop`.

@@ -37,5 +37,7 @@
  "dayplan.err.empty": "Un pla necessita un nom i almenys un pas.",
  "dayplan.err.time": "Escriu l'hora com 07:15.",
  "dayplan.err.gone": "Aquest pla ja no existeix.",
- "dayplan.err.busy": "Ja hi ha un altre pla en marxa."
+ "dayplan.err.busy": "Ja hi ha un altre pla en marxa.",
+ "dayplan.s.use_helpers": "Deixar que altres skills ajudin amb un pas",
+ "dayplan.s.use_helpers.hint": "Per exemple, el company del raspallat del professor de les dents a «rentar-se les dents»: compta els dos minuts amb música, i el pla continua sol després."
 }

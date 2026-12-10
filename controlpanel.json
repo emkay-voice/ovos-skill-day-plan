@@ -197,6 +197,13 @@
      "label": "dayplan.s.use_hygge",
      "type": "checkbox",
      "default": true
+    },
+    {
+     "name": "use_helpers",
+     "label": "dayplan.s.use_helpers",
+     "type": "checkbox",
+     "default": true,
+     "hint": "dayplan.s.use_helpers.hint"
     }
    ]
   },

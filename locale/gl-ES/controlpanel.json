@@ -37,5 +37,7 @@
  "dayplan.err.empty": "Un plan precisa un nome e polo menos un paso.",
  "dayplan.err.time": "Escribe a hora como 07:15.",
  "dayplan.err.gone": "Ese plan xa non existe.",
- "dayplan.err.busy": "Xa hai outro plan en marcha."
+ "dayplan.err.busy": "Xa hai outro plan en marcha.",
+ "dayplan.s.use_helpers": "Deixar que outras skills axuden cun paso",
+ "dayplan.s.use_helpers.hint": "Por exemplo, o compañeiro do cepillado do mestre dos dentes en «lavar os dentes»: conta os dous minutos con música, e o plan segue só despois."
 }

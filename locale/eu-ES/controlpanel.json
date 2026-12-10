@@ -37,5 +37,7 @@
  "dayplan.err.empty": "Plan batek izena eta gutxienez urrats bat behar ditu.",
  "dayplan.err.time": "Idatzi ordua honela: 07:15.",
  "dayplan.err.gone": "Plan hori ez dago jada.",
- "dayplan.err.busy": "Beste plan bat abian da dagoeneko."
+ "dayplan.err.busy": "Beste plan bat abian da dagoeneko.",
+ "dayplan.s.use_helpers": "Utzi beste skill batzuei urrats batean laguntzen",
+ "dayplan.s.use_helpers.hint": "Adibidez, hortzen irakaslearen garbiketa-laguna «hortzak garbitu» urratsean: bi minutuak musikarekin kontatzen ditu, eta plana bere kabuz jarraitzen du gero."
 }

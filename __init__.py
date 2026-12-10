@@ -49,6 +49,7 @@ DEFAULTS = {
     "break_minutes": 5,
     "warn_minute": True,
     "use_hygge": True,
+    "use_helpers": True,
 }
 #: how often the screen and the clocks are looked at while something counts down
 TICK_SECONDS = 1.0
@@ -84,6 +85,7 @@ class DayPlanSkill(ConversationalSkill):
         self._gui_shown = False
         self._last_svg = None
         self._hygge = False           # the hygge skill shows the break
+        self._helpers = {}            # picture -> a skill that helps with such a step
         self._timed = set()           # names of the scheduled starts
         self._clock = time.monotonic
         self._now = lambda: datetime.datetime.now().astimezone()
@@ -102,6 +104,10 @@ class DayPlanSkill(ConversationalSkill):
                                   ("status", self.handle_panel_status),
                                   ("stop", self.handle_panel_stop)):
             self.add_event(BUS + msg_type, handler)
+        # other skills that help with a step (the tooth teacher's brushing buddy
+        # for "brush teeth"): they say so, and are asked again when we start
+        self.add_event(BUS + "helper.register", self.handle_helper_register)
+        self.bus.emit(Message(BUS + "helpers.ping"))
         self._schedule_plans()
 
     def _add_examples(self):
@@ -228,10 +234,12 @@ class DayPlanSkill(ConversationalSkill):
         self.bus.emit(Message(BUS + "step", {"plan": run["plan"]["id"], "index": run["i"],
                                              "count": len(run["plan"]["steps"]), "step": step["text"],
                                              "minutes": step.get("minutes")}))
+        self._helper_start()
 
     def _go(self, to, intro):
         """Move to step `to`, or finish when it is past the last."""
         run = self._run
+        self._helper_stop()
         run.update(i=to, step_at=self._clock(), paused=None, said_up=False, said_minute=False)
         if to >= len(run["plan"]["steps"]):
             self._finish()
@@ -262,6 +270,81 @@ class DayPlanSkill(ConversationalSkill):
         total = step["minutes"] * 60
         at = self._run["paused"] or self._clock()
         return total - (at - self._run["step_at"]), total
+
+    # -- other skills that help with a step ------------------------------------
+    #
+    # A skill can help with a kind of step: the tooth teacher's brushing buddy
+    # with "brush teeth". It registers for one of the step pictures (picked
+    # from the step's words, in every language) with the messages that start
+    # and stop it, and the one it sends when it is done:
+    #
+    #   ovos.day_plan.helper.register {"id", "picture": "toothbrush",
+    #       "start": "ovos.tooth_teacher.brush.start", "stop": "...brush.stop",
+    #       "ended": "ovos.tooth_teacher.brush.ended"}
+    #
+    # When a plan reaches such a step, Day Plan sends `start` with
+    # {"source": "day_plan", "plan", "index"}, leaves the screen to the
+    # helper, and goes on by itself when `ended` comes back with
+    # "completed": true (else it shows the step again). "Done" or "skip"
+    # meanwhile stop the helper. Off with the setting "use_helpers".
+
+    def handle_helper_register(self, message):
+        data = dict(message.data or {})
+        if data.get("picture") and data.get("start") and data.get("ended"):
+            self._helpers[data["picture"]] = data
+
+    def _helper_for(self, step):
+        if not step or not self._flag("use_helpers"):
+            return None
+        return self._helpers.get(picture_for(step["text"], self._texts()["pictures"]))
+
+    def _helper_start(self):
+        run, step = self._run, self._step()
+        helper = self._helper_for(step)
+        if not run or not helper:
+            return
+        run["helper"] = helper
+        index = run["i"]
+
+        def ended(message):
+            if (message.data or {}).get("source") != "day_plan":
+                return
+            self.bus.remove(helper["ended"], ended)
+            self._helper_ended(index, bool((message.data or {}).get("completed")))
+
+        run["helper_ended"] = ended
+        self.bus.on(helper["ended"], ended)
+        self._draw()              # the helper's screen, not ours
+        self.bus.emit(Message(helper["start"], {"source": "day_plan", "plan": run["plan"]["id"], "index": index}))
+
+    def _helper_ended(self, index, completed):
+        with self._lock:
+            run = self._run
+            if not run or run["i"] != index or not run.get("helper"):
+                return
+            run["helper"] = None
+            run.pop("helper_ended", None)
+            if completed:
+                self._go(index + 1, "next_step")
+            else:
+                run["step_at"] = self._clock()
+                self._draw()
+                self._tick_soon()
+
+    def _helper_stop(self):
+        """The plan moves on (or stops) while a helper still runs: stop it."""
+        run = self._run
+        helper = run.pop("helper", None) if run else None
+        if not helper:
+            return
+        ended = run.pop("helper_ended", None)
+        if ended:
+            self.bus.remove(helper["ended"], ended)
+        if helper.get("stop"):
+            self.bus.emit(Message(helper["stop"], {"source": "day_plan"}))
+
+    def _helping(self):
+        return bool(self._run and self._run.get("helper"))
 
     # -- what you can say ----------------------------------------------------
 
@@ -548,7 +631,7 @@ class DayPlanSkill(ConversationalSkill):
                     what = warning["what"]
                     self._say("warn_minute" if what else "warn_minute_plain", what=what)
             run = self._run
-            if run and run["i"] < len(run["plan"]["steps"]) and not self._break:
+            if run and run["i"] < len(run["plan"]["steps"]) and not self._break and not run.get("helper"):
                 left, total = self._step_left()
                 if left is not None and run["paused"] is None:
                     if left <= 0 and not run["said_up"]:
@@ -611,6 +694,8 @@ class DayPlanSkill(ConversationalSkill):
             label = screen["warning_strip" if w["what"] else "warning_strip_plain"].format(
                 time=clock(left), what=w["what"])
             strip = (label, left / w["total"])
+        if self._run and self._run.get("helper"):
+            return None                  # the helper shows its own screen
         if self._run:
             run = self._run
             plan = run["plan"]
@@ -729,6 +814,7 @@ class DayPlanSkill(ConversationalSkill):
                 self._end_break(early=True)
                 return True
             if self._run:
+                self._helper_stop()
                 run, self._run = self._run, None
                 if run["i"] < len(run["plan"]["steps"]):
                     self.bus.emit(Message(BUS + "ended", {"plan": run["plan"]["id"], "completed": False}))

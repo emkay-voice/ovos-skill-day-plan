@@ -37,5 +37,7 @@
  "dayplan.err.empty": "En plan skal have et navn og mindst ét trin.",
  "dayplan.err.time": "Skriv tiden som 07:15.",
  "dayplan.err.gone": "Planen findes ikke længere.",
- "dayplan.err.busy": "En anden plan kører allerede."
+ "dayplan.err.busy": "En anden plan kører allerede.",
+ "dayplan.s.use_helpers": "Lad andre skills hjælpe med et trin",
+ "dayplan.s.use_helpers.hint": "Fx tandlærerens børstemakker ved »børst tænder«: den tæller de to minutter med musik, og planen går videre af sig selv bagefter."
 }
