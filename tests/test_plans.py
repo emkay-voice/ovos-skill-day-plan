@@ -97,3 +97,10 @@ def test_clock_and_fold():
     assert clock(125) == "2:05" and clock(-3) == "0:00"
     assert fold("Sofies  Morgen-rutine!") == "sofies morgen rutine"
     assert fold("Børst tænder") == fold("børst tænder")
+
+
+def test_a_step_can_name_a_teacher():
+    assert read_step("Maths 15 teacher:math") == {"text": "Maths", "minutes": 15, "teacher": "math"}
+    assert read_step("Læs teacher:reading 10") == {"text": "Læs", "minutes": 10, "teacher": "reading"}
+    assert step_line({"text": "Maths", "minutes": 15, "teacher": "math"}) == "Maths 15 teacher:math"
+    assert read_step(step_line(read_step("Maths 15 teacher:math"))) == read_step("Maths 15 teacher:math")

@@ -262,3 +262,25 @@ def test_no_helpers_when_turned_off(skill):
     skill.handle_start(said("start bedtime", plan="bedtime"))
     skill.converse(Message("x", {"utterances": ["done"]}))
     assert HELPER["start"] not in types(skill)
+
+
+def test_a_step_with_a_teacher_starts_a_lesson_for_the_plans_person(skill):
+    """#1: "Maths 15 teacher:math" asks the maths teacher for a lesson for the
+    plan's person, and the plan goes on when teacher-core says it is over."""
+    from ovos_skill_day_plan.plans import make_plan, read_step
+    skill.plans.put(make_plan("Homework", "Sofie", [read_step("Maths 15 teacher:math"), read_step("Read 10")]))
+    skill.handle_start(said("start homework", plan="homework"))
+    starts = [m for m in skill.sent if m["type"] == "ovos.teacher.math.request"]
+    assert starts and starts[-1]["data"]["mode"] == "lesson" and starts[-1]["data"]["learner"] == "Sofie"
+    assert starts[-1]["data"]["source"] == "day_plan" and skill._helping()
+    skill.bus.emit(Message("ovos.teacher.math.request.done", {"source": "day_plan", "completed": True}))
+    assert not skill._helping() and skill._run["i"] == 1
+
+
+def test_done_during_a_lesson_stops_the_teacher(skill):
+    from ovos_skill_day_plan.plans import make_plan, read_step
+    skill.plans.put(make_plan("Homework", "", [read_step("Maths teacher:math"), read_step("Read")]))
+    skill.handle_start(said("start homework", plan="homework"))
+    assert "learner" not in [m for m in skill.sent if m["type"] == "ovos.teacher.math.request"][-1]["data"]
+    skill.converse(Message("x", {"utterances": ["done"]}))
+    assert "ovos.teacher.math.stop" in types(skill)

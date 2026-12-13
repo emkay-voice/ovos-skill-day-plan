@@ -296,6 +296,14 @@ class DayPlanSkill(ConversationalSkill):
     def _helper_for(self, step):
         if not step or not self._flag("use_helpers"):
             return None
+        if step.get("teacher"):
+            # "Maths 15 teacher:math": a lesson with that teacher for the
+            # plan's person; teacher-core says when it is over (#1)
+            tid = step["teacher"]
+            person = ((self._run or {}).get("plan") or {}).get("person") or ""
+            return {"id": f"teacher:{tid}", "start": f"ovos.teacher.{tid}.request",
+                    "stop": f"ovos.teacher.{tid}.stop", "ended": f"ovos.teacher.{tid}.request.done",
+                    "data": {"mode": "lesson", **({"learner": person} if person else {})}}
         return self._helpers.get(picture_for(step["text"], self._texts()["pictures"]))
 
     def _helper_start(self):
@@ -315,7 +323,8 @@ class DayPlanSkill(ConversationalSkill):
         run["helper_ended"] = ended
         self.bus.on(helper["ended"], ended)
         self._draw()              # the helper's screen, not ours
-        self.bus.emit(Message(helper["start"], {"source": "day_plan", "plan": run["plan"]["id"], "index": index}))
+        self.bus.emit(Message(helper["start"], {**(helper.get("data") or {}),
+                                                "source": "day_plan", "plan": run["plan"]["id"], "index": index}))
 
     def _helper_ended(self, index, completed):
         with self._lock:

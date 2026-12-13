@@ -38,6 +38,8 @@ MAX_MINUTES = 180
 
 #: "Brush teeth 2", "Brush teeth, 2 min", "Brush teeth (2 minutes)"
 _MINUTES = re.compile(r"^(.*?)[\s,(]+(\d{1,3})\s*[^\d\s)]*\)?\.?\s*$")
+#: "Maths 15 teacher:math": the step is a lesson with that teacher (#1)
+_TEACHER = re.compile(r"\s*\bteacher:([a-z0-9_-]+)\b", re.I)
 _TIME = re.compile(r"^\s*(\d{1,2})[:.](\d{2})\s*$")
 
 
@@ -63,17 +65,26 @@ def read_step(line):
     line = clean_text(line)
     if not line:
         return None
+    teacher = _TEACHER.search(line)
+    if teacher:
+        line = clean_text(_TEACHER.sub("", line))
+        if not line:
+            return None
+    step = {"text": line}
     match = _MINUTES.match(line)
     if match and match.group(1).strip():
         minutes = int(match.group(2))
         if 0 < minutes <= MAX_MINUTES:
-            return {"text": match.group(1).strip(" ,-"), "minutes": minutes}
-    return {"text": line}
+            step = {"text": match.group(1).strip(" ,-"), "minutes": minutes}
+    if teacher:
+        step["teacher"] = teacher.group(1).lower()
+    return step
 
 
 def step_line(step):
     """The other way: a step as a line in the control panel."""
-    return f'{step["text"]} {step["minutes"]}' if step.get("minutes") else step["text"]
+    line = f'{step["text"]} {step["minutes"]}' if step.get("minutes") else step["text"]
+    return f'{line} teacher:{step["teacher"]}' if step.get("teacher") else line
 
 
 def read_time(text):
