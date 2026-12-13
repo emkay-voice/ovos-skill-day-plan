@@ -45,6 +45,12 @@ says when one minute is left, and says when the time is up – but the next
 step still waits for "done", so nobody is hurried on. A plan with a time
 begins by itself ("Sofie, it's time for the morning routine").
 
+A step can be a lesson: `Maths 15 teacher:math` asks the
+[maths teacher](https://github.com/emkay-voice/ovos-skill-math-teacher) for a
+lesson for the plan's person, and the plan goes on when the lesson is over –
+any teacher on [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core)
+(`teacher:reading`, `teacher:language` …).
+
 Make and change plans on the control panel page, or by voice: *"add brushing
 teeth to the morning routine"* adds a step, and makes the plan if it is new.
 Each person in the house can have their own plans with the same names; when
