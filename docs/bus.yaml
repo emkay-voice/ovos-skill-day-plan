@@ -1,0 +1,44 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.day_plan.break:
+    when: a break in a day plan started or ended
+    data: '{early, minutes, state}'
+  ovos.day_plan.ended:
+    when: a day plan is done
+    data: '{completed, plan}'
+  ovos.day_plan.helpers.ping:
+    when: at start – asks skills that help with a step (the tooth teacher for "brush teeth") to register
+  ovos.day_plan.started:
+    when: a day plan started – at its time, or when asked
+    data: '{plan, why}'
+  ovos.day_plan.step:
+    when: 'say the step now: what comes, and its minutes'
+    data: '{count, index, minutes, plan, step}'
+  ovos.day_plan.warning:
+    when: '"In five minutes we turn off the game" – a countdown on the screen, a word when one minute is left, and
+      one when it is time'
+    data: '{minutes, state, what}'
+  ovos.hygge.hide:
+    when: takes the hygge screen off when a break ends
+  ovos.hygge.show:
+    when: ask the hygge skill to show the aquarium; True if it does
+    data: '{id}'
+listens:
+  ovos.day_plan.delete:
+    does: 'control panel: deletes a day plan'
+  ovos.day_plan.helper.register:
+    does: a skill registers to help with a kind of step, with its start, stop and ended messages
+  ovos.day_plan.plans:
+    does: 'control panel: the day plans'
+  ovos.day_plan.save:
+    does: 'control panel: saves a day plan'
+  ovos.day_plan.start:
+    does: 'control panel: starts a day plan'
+  ovos.day_plan.status:
+    does: 'control panel: the day plan on now, and its step'
+  ovos.day_plan.stop:
+    does: 'control panel: stops the day plan'
+  ovos.hygge.show.response:
+    does: the answer to ovos.hygge.show, which it asked
