@@ -20,11 +20,6 @@ def fields(text):
     return set(FIELD.findall(text))
 
 
-def test_every_emkay_language():
-    assert sorted(LANGS) == ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
-                             "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
-
-
 @pytest.mark.parametrize("lang", LANGS)
 def test_dayplan_json(lang):
     da, own = load(DA / "dayplan.json"), load(ROOT / "locale" / lang / "dayplan.json")

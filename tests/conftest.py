@@ -19,7 +19,10 @@ import pytest  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 # Danish first: it is the original the others are checked against
-LANGS = ["da-DK"] + sorted(p.name for p in (ROOT / "locale").iterdir() if p.is_dir() and p.name != "da-DK")
+#: Emkay's languages (emkay-voice/design's languages.json) have every text. Other
+#: languages come one file at a time from OVOS Localize, so they may be partial.
+LANGS = ["da-DK", "ca-ES", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+         "pt-BR", "pt-PT", "sv-SE"]
 _ids = itertools.count(1)
 
 
